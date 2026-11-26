@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefing Diário — 2026-11-26</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+        :root {
+            --bg: #FDF6F0;
+            --card-bg: #FFFFFF;
+            --text: #2D2420;
+            --text-light: #6B5B52;
+            --accent: #6b5548;
+            --accent-light: #8A6C5E;
+            --link: #4A7C6F;
+            --border: #E8DDD5;
+            --shadow: rgba(107, 85, 72, 0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .header .subtitle {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 8px var(--shadow);
+            overflow: hidden;
+            transition: box-shadow 0.2s;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 16px var(--shadow);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg);
+        }
+
+        .card-header .icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .card-header h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        .card-science .card-header { background: #F0F4F8; border-color: #B8C9D9; }
+        .card-trends .card-header { background: #FFF5EC; border-color: #E8C9A8; }
+        .card-hot .card-header { background: #FFF0EC; border-color: #E8A898; }
+        .card-alert .card-header { background: #FFFAEC; border-color: #E8D498; }
+        .card-idea .card-header { background: #ECFAF0; border-color: #98D4A8; }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin: 1.5rem 0 0.75rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        h3:first-child {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 0.75rem;
+            color: var(--text);
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        li::before {
+            content: '\203A';
+            position: absolute;
+            left: 0;
+            color: var(--accent-light);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        strong {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--link);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: var(--link);
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent-light);
+            padding: 0.75rem 1rem;
+            margin: 1rem 0;
+            background: var(--bg);
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+            color: var(--text-light);
+        }
+
+        code {
+            background: var(--bg);
+            padding: 0.15rem 0.4rem;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            .header { padding: 2rem 1rem; }
+            .header h1 { font-size: 1.6rem; }
+            .container { padding: 1rem; }
+            .card-body { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Briefing Diário — 2026-11-26</h1>
+        <div class="subtitle">Pesquisa de tendencias para @carolbxfrazao</div>
+    </div>
+    <div class="container">
+        
+    <section class="card card-science">
+        <div class="card-header">
+            <span class="icon">🔬</span>
+            <h2>Descobertas Científicas Relevantes</h2>
+        </div>
+        <div class="card-body">
+            <h3>1. O "não saber" ficou mais difícil de aguentar: 30 anos de dados com universitários</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Intolerance of Uncertainty Among US and Canadian Young Adults Attending College 1992-2023: A Meta-Analysis"</li>
+<li><strong>Data de Publicação:</strong> online em 18/11/2026 (<em>JAMA Psychiatry</em>)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1001/jamapsychiatry.2026.3843" target="_blank">10.1001/jamapsychiatry.2026.3843</a> · <a href="https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2856463" target="_blank">Resumo na JAMA Psychiatry</a> · <a href="https://www.eurekalert.org/news-releases/1152163" target="_blank">Release da Columbia (EurekAlert, 18/11/2026)</a></li>
+<li><strong>Status:</strong> Revisado por pares. Meta-análise com hipótese pré-registrada. Li o resumo e o release, não o artigo completo.</li>
+<li><strong>Achado:</strong> "Intolerância à incerteza" é a tendência de sentir o "não saber o que vai acontecer" como ameaça. Os autores a tratam como um fator de risco que aparece em vários tipos de ansiedade. A equipe de Jeroen van Baar (Boston University e Columbia) e Katherine Keyes (Columbia) juntou estudos que aplicaram o mesmo questionário em universitários dos EUA e do Canadá entre 1992 e 2023. <strong>Pelo resumo, foram 137 estudos e 37.298 participantes</strong> (o release fala em 138 estudos e 35.296 pessoas; fico com o número do resumo). A pontuação subiu de forma constante, cerca de 0,6 ponto por ano nas duas versões do questionário. <strong>E o ritmo triplicou a partir de 2012:</strong> 0,06 desvio-padrão por ano entre 2012 e 2023, contra 0,02 entre 1992 e 2011.</li>
+<li><strong>Implicação prática:</strong> Dá nome a uma queixa muito comum: a pessoa não sofre só pelo que pode dar errado, sofre por não saber. Isso conversa com o planejamento de fim de ano, a espera de resultado de exame, a resposta que não chega. Keyes diz no release que a intolerância à incerteza "não é em si um desfecho de saúde nem uma causa raiz de doença", mas que reduzi-la pode ajudar a conter o aumento de sintomas de ansiedade e de humor. <strong>Ressalvas:</strong> o estudo só mostra que a pontuação subiu ao longo dos anos e não diz o porquê. A virada em 2012 coincide com a popularização do smartphone, mas o estudo não testou isso. Só entraram universitários dos EUA e do Canadá: o público da Carol é outro (mulheres de 25 a 45 anos, no Brasil). O resumo fala em ansiedade; a depressão aparece só no release.</li>
+<li><strong>Cruzamento com o vault:</strong> <code>B02 Resources/Psicologia/TRANSTORNOS MENTAIS/Ansiedade.md</code> define ansiedade como "desregulação do medo", cita a TCC como tratamento padrão-ouro e tem a seção <strong>"Sinal de Segurança"</strong>, que é a ponte natural: o que o cérebro usa para se acalmar quando não tem a resposta. <code>Neurobiologia/ENCÉFALO/CÉREBRO/Amígdala.md</code> registra que a amígdala é "sensível em especial a [...] incertezas sociais". O termo "intolerância à incerteza" não aparece no B02: ângulo novo. O briefing de 03/11 tocou em incerteza só pelo lado da atenção (multitarefa).</li>
+</ul>
+<h3>2. O cérebro mais velho "lava" menos durante o sono, e não é só porque dorme menos</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "The aging human brain exhibits reduced hemodynamic and cerebrospinal fluid flow waves during sleep"</li>
+<li><strong>Data de Publicação:</strong> 13/11/2026 (<em>Nature Aging</em>)</li>
+<li><strong>Fonte:</strong> <a href="https://www.nature.com/articles/s43587-026-01270-4" target="_blank">Artigo na Nature Aging</a> · <a href="https://news.mit.edu/2026/waste-clearing-waves-in-brain-during-sleep-are-impaired-in-older-adults-1113" target="_blank">MIT News (13/11/2026)</a></li>
+<li><strong>Status:</strong> Revisado por pares. Li o release do MIT; a página da revista pede login. O release não informa o número total de participantes.</li>
+<li><strong>Achado:</strong> Durante o sono profundo, ondas de líquor (o líquido que banha o cérebro) entram e saem, e isso ajuda a remover resíduos. O laboratório de Laura Lewis (MIT) comparou voluntários de 18 a 39 anos com voluntários de 60 a 84 anos, em sessões de cerca de duas horas à noite, com ressonância e eletroencefalograma ao mesmo tempo. <strong>Nos mais velhos, as ondas de líquor foram bem menores.</strong> Segundo os autores, essa queda acompanha a redução das ondas lentas do sono profundo e "não é só resultado de dormir menos". Nos testes com a pessoa acordada, mudanças na circulação do cérebro explicaram boa parte da queda, mas não toda.</li>
+<li><strong>Implicação prática:</strong> Ajuda a explicar por que a qualidade do sono profundo importa, e não só o número de horas. Serve para conteúdo sobre sono na maturidade e sobre os pais da seguidora. <strong>Ressalvas:</strong> nenhum participante tinha doença neurodegenerativa, e os autores dizem que ainda vão investigar se essa queda aumenta o risco de demência: a ligação com Alzheimer <strong>não foi testada</strong>. O próprio release lembra que um estudo anterior do grupo, com "ruído rosa" durante o sono, só foi feito em jovens.</li>
+<li><strong>Cruzamento com o vault:</strong> <code>B02 Resources/Comportamentos/SONO/Sono.md</code> já diz que o sono profundo (NREM) "é essencial para a limpeza de toxinas no cérebro" e descreve a fase N3 como sono de ondas lentas. O estudo dá o dado novo: essa limpeza diminui com a idade. O briefing de 23/10 citou líquor em outro contexto.</li>
+</ul>
+<h3>3. TDAH e ansiedade em crianças: três "perfis cerebrais" que atravessam os diagnósticos</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Deep learning of brain–behavior dimensions identifies transdiagnostic biotypes in youth with ADHD and anxiety disorders"</li>
+<li><strong>Data de Publicação:</strong> divulgado em 11/11/2026 (<em>Nature Mental Health</em>)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1038/s44220-026-00740-3" target="_blank">10.1038/s44220-026-00740-3</a> · <a href="https://medicalxpress.com/news/2026-11-brain-biotypes-kids-adhd-anxiety.html" target="_blank">Medical Xpress / Stanford Medicine (11/11/2026)</a></li>
+<li><strong>Status:</strong> Revisado por pares. Li a matéria de divulgação, não o artigo.</li>
+<li><strong>Achado:</strong> Um estudo liderado pela Stanford Medicine, com autores da Universidade de Iowa, usou aprendizado de máquina para cruzar exames de imagem do cérebro com comportamento em crianças do estudo americano ABCD, que entraram na pesquisa com 9 ou 10 anos. Foram <strong>3.508 crianças com diagnóstico de TDAH, ansiedade ou os dois</strong>, 693 que só receberam o diagnóstico depois e 1.947 sem diagnóstico. A validação foi feita em outras 224 crianças. Saíram três perfis: <strong>"externalizante-desinibido"</strong> (impulsividade, desafio, agressividade; mais comum no TDAH), <strong>"internalizante-angustiado"</strong> (culpa, tensão, <strong>perfeccionismo</strong>, sintomas ansiosos e depressivos; mais comum na ansiedade) e <strong>"misto"</strong> (problemas de atenção, irritabilidade e autolesão; mais comum no TDAH). Os três apareceram em todas as categorias de diagnóstico. E os perfis já estavam visíveis nos exames iniciais das crianças que só foram diagnosticadas mais tarde.</li>
+<li><strong>Implicação prática:</strong> Para a mãe, o recado é que dois filhos com o mesmo diagnóstico podem funcionar de jeitos bem diferentes, e que perfeccionismo e culpa numa criança merecem tanta atenção quanto a agitação. <strong>Ressalvas:</strong> o próprio autor sênior, Yu Zhang, diz que os biotipos "provavelmente não vão substituir" o diagnóstico por sintomas: a ideia é complementar e, no futuro, usar em pesquisas de tratamento. Não existe exame de cérebro para diagnosticar TDAH no consultório hoje.</li>
+<li><strong>Cruzamento com o vault:</strong> <code>B02 Resources/Psicologia/TRANSTORNOS MENTAIS/TDAH.md</code> e <code>Ansiedade.md</code> são as notas de apoio; <code>Maternidade/</code> dá o enquadramento para mães. O TDAH apareceu nos briefings de 27/10, 13/11 (adaptações escolares) e 17/11. O ângulo novo é o perfil "internalizante", o da criança perfeccionista e culpada.</li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-trends">
+        <div class="card-header">
+            <span class="icon">📈</span>
+            <h2>Top 3 Tendências para Conteúdo Agora</h2>
+        </div>
+        <div class="card-body">
+            <h3>1. Neuralink recebe aval para o primeiro estudo "pivotal" de implante cerebral nos EUA</h3>
+<ul>
+<li><strong>Tema:</strong> O que muda quando um implante cérebro-computador passa para a fase de estudo que pode levar à aprovação.</li>
+<li><strong>Por que está em alta:</strong> Anunciado ontem (25/11). A FDA autorizou o estudo LINK, descrito como o primeiro ensaio pivotal do país para um implante cérebro-computador. Ele vai avaliar segurança e eficácia em adultos com paralisia grave por ELA, que vão controlar dispositivos digitais com o pensamento, com acompanhamento de até 24 meses. A empresa cita mais de 30 pessoas já implantadas nos estudos iniciais (EUA, Canadá e Reino Unido). Não divulgou quantos participantes nem quais centros.</li>
+<li><strong>Ângulo para Carol:</strong> Carrossel de neurotecnologia: "aprovado para testar não é aprovado para vender". Explicar em 4 telas as fases de um estudo clínico e onde a tecnologia está. Apoio em <code>B02 Resources/Neurociências/Neurotecnologia.md</code>. <strong>Ressalvas:</strong> a própria cobertura frisa que o aval <strong>não</strong> autoriza uso médico geral; o dispositivo continua experimental. Implantes saíram nos briefings de 09/11, 13/11 e 17/11: só vale com o ângulo regulatório.</li>
+<li><strong>Gancho sugerido:</strong> "Saiu a manchete 'Neuralink aprovada'. Ela foi aprovada para testar. Não para vender."</li>
+<li><strong>Fonte:</strong> <a href="https://interestingengineering.com/health/neuralink-fda-approval-link-pivotal-brain-implant-trial" target="_blank">Interesting Engineering (25/11/2026)</a> · <a href="https://www.digitaltrends.com/computing/fda-clears-neuralink-to-start-the-first-pivotal-us-trial-of-an-implantable-brain-computer-interface/" target="_blank">Digital Trends</a></li>
+</ul>
+<h3>2. Estresse no começo da vida e dor crônica: um circuito que aparece só nas fêmeas</h3>
+<ul>
+<li><strong>Tema:</strong> Um estudo na <em>Science</em> mostra, em camundongos, como o estresse precoce deixa a dor crônica mais forte e mais duradoura nas fêmeas.</li>
+<li><strong>Por que está em alta:</strong> Saiu ontem (25/11) na <em>Science</em>, uma das revistas mais citadas do mundo. A equipe da Universidade de Heidelberg e do Instituto Central de Saúde Mental (Mannheim) isolou camundongos depois do desmame. Já adultas, depois de uma lesão de nervo, as fêmeas tiveram sensibilidade à dor maior e mais persistente, além de mais comportamento de esquiva ligado à ansiedade. Isso não apareceu nos machos. O efeito passou por um circuito entre o tálamo e a amígdala (o centro de medo e ansiedade). Quando os pesquisadores desligaram esse circuito, a sensibilidade extra caiu, sem mexer na dor aguda da lesão.</li>
+<li><strong>Ângulo para Carol:</strong> YouTube ou carrossel "por que a dor da mulher não é frescura": usar o estudo como porta de entrada para a pergunta de por que a dor crônica pesa diferente nas mulheres, e para o fato de que a pesquisa começa a comparar fêmeas e machos nos modelos animais. Ponte com <code>B02 Resources/Neurociências/NEUROCIÊNCIA AFETIVA/Fraturas Emocionais.md</code> e <code>Amígdala.md</code>. <strong>Ressalvas:</strong> é estudo em animal. Os próprios autores escrevem que os achados "não podem ser transferidos diretamente para humanos". O dado de que mulheres são maioria nas dores crônicas não vem deste estudo e precisa de fonte própria antes de ir ao ar.</li>
+<li><strong>Gancho sugerido:</strong> "Um estudo na Science achou, em camundongos, um caminho no cérebro que liga estresse na infância a dor crônica. E ele só apareceu nas fêmeas."</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1126/science.adx5757" target="_blank">10.1126/science.adx5757</a> · <a href="https://medicalxpress.com/news/2026-11-early-life-stress-brain-chronic.html" target="_blank">Medical Xpress (25/11/2026)</a></li>
+</ul>
+<h3>3. "Dezembrite": o cansaço de fim de ano começa a aparecer agora</h3>
+<ul>
+<li><strong>Tema:</strong> O peso emocional do encerramento do ano: balanço de metas, comparação, agenda social e cobrança.</li>
+<li><strong>Por que está em alta:</strong> É um tema sazonal que volta todo ano entre o fim de novembro e dezembro. As matérias brasileiras localizadas ainda são do ciclo passado: a Forbes Brasil (dez/2025) cita a estimativa da Isma-BR de que o estresse do brasileiro sobe 75% em dezembro, e a Fast Company Brasil lista sinais da "síndrome do fim do ano". As matérias lembram que não é um diagnóstico médico.</li>
+<li><strong>Ângulo para Carol:</strong> Reel ou carrossel "não é preguiça, é dezembro". Dá para juntar com a descoberta 1: parte do peso de dezembro é a incerteza (o que vai dar, o que não deu, o ano que vem). Apoio em <code>B02 Resources/Psicologia/TRANSTORNOS MENTAIS/Burnout.md</code>. <strong>Ressalvas:</strong> não localizei estudo publicado por trás do número da Isma-BR. Usar como "estimativa citada pela imprensa" ou deixar de fora. Sem matéria de 2026 até agora.</li>
+<li><strong>Gancho sugerido:</strong> "Se você está mais cansada agora do que em outubro, a culpa não é só da agenda."</li>
+<li><strong>Fonte:</strong> <a href="https://forbes.com.br/carreira/2025/12/estresse-no-fim-de-ano-saiba-como-superar-a-dezembrite/" target="_blank">Forbes Brasil (dez/2025)</a> · <a href="https://fastcompanybrasil.com/worklife/sindrome-do-fim-do-ano-sinais-comuns-que-muita-gente-ignora/" target="_blank">Fast Company Brasil</a></li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-hot">
+        <div class="card-header">
+            <span class="icon">🔥</span>
+            <h2>Temas Quentes no Instagram/YouTube (últimas 72h)</h2>
+        </div>
+        <div class="card-body">
+            <p>1. <strong>Intolerância à incerteza, ainda sem cobertura em português</strong>: o estudo da <em>JAMA Psychiatry</em> (descoberta 1) circulou na imprensa americana entre 18 e 19/11 (Columbia, Neuroscience News, News-Medical, PhillyVoice). Não localizei matéria brasileira: é uma janela para chegar primeiro com o tema. <a href="https://www.news-medical.net/news/20261119/Rising-intolerance-of-uncertainty-drives-anxiety-in-young-adults.aspx" target="_blank">News-Medical (19/11/2026)</a> · <a href="https://neurosciencenews.com/anxiety-uncertainty-psychology-32427/" target="_blank">Neuroscience News</a> · <a href="https://www.publichealth.columbia.edu/news/sharp-rise-key-psychological-risk-factor-may-help-explain-growing-anxiety-among-young-adults" target="_blank">Columbia Public Health</a></p>
+<p>2. <strong>"Ruído rosa" para dormir</strong>: o MIT divulgou em 15/11 um estudo em que sons suaves tocados durante o sono aumentaram as ondas de limpeza do cérebro em jovens. É o tipo de achado que vira tendência de "som para dormir" nas redes. Os autores dizem que não mediram se mais resíduo foi removido nem se o sono melhorou. <a href="https://www.sciencedaily.com/releases/2026/11/261115085533.htm" target="_blank">ScienceDaily (15/11/2026)</a></p>
+<p>3. <strong>The Diary Of A CEO (BIBLIOTECA)</strong>: no diretório consultado, o episódio mais recente é de 20/11, com um cientista de longevidade de Harvard falando de padrões de alimentação e envelhecimento (28 min). Em 13/11 saiu um corte sobre o "eu autêntico" moldado pela infância. Não ouvi os episódios; servem de referência de gancho, não de fonte científica. <a href="https://www.blackcountryradio.co.uk/player/podcasts/the-diary-of-a-ceo-with-steven-bartlett/" target="_blank">Black Country Radio: lista de episódios do DOAC</a></p>
+<p>4. <strong>Huberman Lab (BIBLIOTECA)</strong>: nas listagens de novembro aparecem duas edições curtas da série "Essentials": uma com Mary Helen Immordino-Yang, sobre emoções e fatores sociais no aprendizado (12/11), e outra com Susanna Søberg, sobre frio, calor e metabolismo (05/11). A numeração dos episódios muda de um diretório para outro. <a href="https://podurama.com/podcast/huberman-lab-i1545953110" target="_blank">Podurama: Huberman Lab</a></p>
+<p>5. <strong>Neuralink na imprensa (25 e 26/11)</strong>: o aval da FDA (tendência 1) tomou as manchetes de tecnologia. No Brasil, a cobertura mais recente localizada é da Forbes Brasil (set/2026), sobre um homem com ELA que voltou a falar com o implante. <a href="https://www.benzinga.com/news/health-care/26/11/63661320/elon-musks-neuralink-wins-fda-clearance-for-brain-implant-trial-in-patients-with-als" target="_blank">Benzinga (25/11/2026)</a> · <a href="https://forbes.com.br/forbes-saude/2026/09/homem-com-ela-volta-a-falar-apos-implante-cerebral-da-neuralink/" target="_blank">Forbes Brasil (set/2026)</a></p>
+        </div>
+    </section>
+
+    <section class="card card-alert">
+        <div class="card-header">
+            <span class="icon">⚠️</span>
+            <h2>Alerta de Ruído</h2>
+        </div>
+        <div class="card-body">
+            <ul>
+<li><strong>"A geração de hoje é fraca" ou "o celular causou a ansiedade"</strong>: o estudo da <em>JAMA Psychiatry</em> mostra que a intolerância à incerteza subiu e acelerou depois de 2012. Não testa a causa, e só inclui universitários dos EUA e do Canadá. <a href="https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2856463" target="_blank">JAMA Psychiatry</a></li>
+<li><strong>"Estresse na infância causa dor crônica em mulheres"</strong>: o estudo da <em>Science</em> foi feito em camundongos, e os autores dizem que o resultado não pode ser transferido direto para humanos. DOI <a href="https://doi.org/10.1126/science.adx5757" target="_blank">10.1126/science.adx5757</a></li>
+<li><strong>"Exame de cérebro já diagnostica TDAH"</strong>: os biotipos da <em>Nature Mental Health</em> são ferramenta de pesquisa; o autor sênior diz que eles provavelmente não vão substituir o diagnóstico por sintomas. <a href="https://medicalxpress.com/news/2026-11-brain-biotypes-kids-adhd-anxiety.html" target="_blank">Medical Xpress</a></li>
+<li><strong>"Neuralink aprovada"</strong>: a FDA autorizou um estudo clínico, não a venda nem o uso médico geral. <a href="https://interestingengineering.com/health/neuralink-fda-approval-link-pivotal-brain-implant-trial" target="_blank">Interesting Engineering</a></li>
+<li><strong>"Ruído rosa limpa o cérebro" ou "som para dormir previne Alzheimer"</strong>: o estudo do MIT viu ondas de líquor maiores em jovens, sem medir remoção de resíduos nem qualidade do sono. Nos idosos, a intervenção ainda não foi testada. <a href="https://www.sciencedaily.com/releases/2026/11/261115085533.htm" target="_blank">ScienceDaily</a> · <a href="https://news.mit.edu/2026/waste-clearing-waves-in-brain-during-sleep-are-impaired-in-older-adults-1113" target="_blank">MIT News</a></li>
+<li><strong>"Livre-arbítrio é uma ilusão"</strong>: o ScienceDaily republicou em 18/11 um estudo da <em>Imaging Neuroscience</em> que é de março de 2026 (EEG em 49 pessoas, escolhendo balões coloridos). Não é novidade, e a própria cobertura discorda sobre o que ele significa para o livre-arbítrio. <a href="https://www.sciencedaily.com/releases/2026/11/261118065524.htm" target="_blank">ScienceDaily (18/11/2026)</a> · <a href="https://scitechdaily.com/are-your-choices-really-yours-new-brain-study-raises-big-questions/" target="_blank">SciTechDaily</a></li>
+<li><strong>"Mais tela deixa a criança mais inteligente"</strong>: o estudo finlandês (260 crianças, 8 anos de acompanhamento) voltou a circular no ScienceDaily em 17/11, mas é de agosto de 2026. É observacional, o tempo de tela foi informado por questionário, e outro estudo maior (ABCD) apontou o contrário. <a href="https://www.thestar.com.my/tech/tech-news/2026/08/21/new-study-finds-children-with-more-screen-time-didnt-score-worse-on-cognitive-tests-they-scored-better" target="_blank">The Star (21/08/2026)</a> · <a href="https://scitechdaily.com/more-screen-time-better-thinking-an-8-year-study-finds-a-surprising-link/" target="_blank">SciTechDaily</a></li>
+<li><strong>Sono e memória por "neurônios de conceito"</strong>: um estudo na <em>Nature Communications</em> (Niediek e colegas, PMID 43067618) diz no título que o sono consolida o <em>conteúdo</em> das lembranças, não a ordem dos fatos. Não consegui ler o texto (a revista pede login e o preprint bloqueou o acesso). Não usar antes de abrir o artigo. <a href="https://pubmed.ncbi.nlm.nih.gov/43067618/" target="_blank">PubMed</a></li>
+<li><strong>Já coberto recentemente</strong>: Black Friday (03/11, 05/11, 13/11 e 17/11, e o dia é amanhã), implantes cerebrais (09/11, 13/11 e 17/11), segurar a emoção e cortisol, musculação e depressão, hábito e fim de semana, redes sociais e ansiedade, sono irregular, TDPM, cansaço mental e glutamato. Evitar repetir sem ângulo novo.</li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-idea">
+        <div class="card-header">
+            <span class="icon">💡</span>
+            <h2>Ideia Rápida do Dia</h2>
+        </div>
+        <div class="card-body">
+            <ul>
+<li><strong>Tema:</strong> "O problema não é o que vai acontecer. É não saber." O que 30 anos de dados mostram sobre a intolerância à incerteza.</li>
+<li><strong>Formato:</strong> Reel de 45-60s, falando para a câmera, com a frase "e se...?" escrita várias vezes na tela no começo.</li>
+<li><strong>Estrutura (MAS / PORTANTO):</strong> Gancho → cena real (você manda a mensagem, ele visualiza e não responde; o exame fica pronto só na semana que vem; o chefe pede "uma conversa amanhã" — e a cabeça preenche o vazio com o pior cenário) → <strong>MAS</strong> isso tem nome: intolerância à incerteza, o jeito de o cérebro tratar o "não sei" como perigo. Uma meta-análise publicada na semana passada na <em>JAMA Psychiatry</em> juntou mais de 130 estudos com universitários dos EUA e do Canadá, de 1992 a 2023: essa intolerância subiu ano a ano, e a partir de 2012 passou a subir três vezes mais rápido. Os autores a ligam ao aumento da ansiedade → <strong>PORTANTO</strong> a saída não é ter todas as respostas, que você não vai ter. É treinar o cérebro a aguentar o intervalo: dizer em voz alta "eu ainda não sei, e tudo bem não saber até quinta" e voltar para a próxima tarefa concreta → CTA: "Comenta aqui qual é o 'e se' que mais te persegue."</li>
+<li><strong>Gancho:</strong> "Não é o que vai acontecer que tira o seu sono. É não saber."</li>
+<li><strong>Cuidado ao gravar:</strong> o estudo é com universitários da América do Norte, não com mulheres adultas no Brasil. Ele mostra o aumento, não a causa: não dizer que "o celular causou". A frase do PORTANTO é uma aplicação inspirada na TCC (ver <code>Ansiedade.md</code>), não um resultado testado neste estudo. Ponte de fé possível, sem forçar: confiar não é ter a resposta, é aguentar não ter.</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1001/jamapsychiatry.2026.3843" target="_blank">10.1001/jamapsychiatry.2026.3843</a> · <a href="https://www.eurekalert.org/news-releases/1152163" target="_blank">EurekAlert (18/11/2026)</a></li>
+</ul>
+        </div>
+    </section>
+    </div>
+    <div class="footer">
+        <p>Sem acesso a métricas das plataformas: a lista vem do que saiu em sites públicos, não de engajamento medido. A data de cada item está marcada.<br>Não localizei, na web aberta, publicação dos perfis de Instagram e TikTok da BIBLIOTECA sobre os temas de hoje.</p>
+    </div>
+</body>
+</html>
