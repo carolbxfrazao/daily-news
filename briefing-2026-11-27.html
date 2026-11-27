@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefing Diário — 2026-11-27</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+        :root {
+            --bg: #FDF6F0;
+            --card-bg: #FFFFFF;
+            --text: #2D2420;
+            --text-light: #6B5B52;
+            --accent: #6b5548;
+            --accent-light: #8A6C5E;
+            --link: #4A7C6F;
+            --border: #E8DDD5;
+            --shadow: rgba(107, 85, 72, 0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .header .subtitle {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 8px var(--shadow);
+            overflow: hidden;
+            transition: box-shadow 0.2s;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 16px var(--shadow);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg);
+        }
+
+        .card-header .icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .card-header h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        .card-science .card-header { background: #F0F4F8; border-color: #B8C9D9; }
+        .card-trends .card-header { background: #FFF5EC; border-color: #E8C9A8; }
+        .card-hot .card-header { background: #FFF0EC; border-color: #E8A898; }
+        .card-alert .card-header { background: #FFFAEC; border-color: #E8D498; }
+        .card-idea .card-header { background: #ECFAF0; border-color: #98D4A8; }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin: 1.5rem 0 0.75rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        h3:first-child {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 0.75rem;
+            color: var(--text);
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        li::before {
+            content: '\203A';
+            position: absolute;
+            left: 0;
+            color: var(--accent-light);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        strong {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--link);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: var(--link);
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent-light);
+            padding: 0.75rem 1rem;
+            margin: 1rem 0;
+            background: var(--bg);
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+            color: var(--text-light);
+        }
+
+        code {
+            background: var(--bg);
+            padding: 0.15rem 0.4rem;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            .header { padding: 2rem 1rem; }
+            .header h1 { font-size: 1.6rem; }
+            .container { padding: 1rem; }
+            .card-body { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Briefing Diário — 2026-11-27</h1>
+        <div class="subtitle">Pesquisa de tendencias para @carolbxfrazao</div>
+    </div>
+    <div class="container">
+        
+    <section class="card card-science">
+        <div class="card-header">
+            <span class="icon">🔬</span>
+            <h2>Descobertas Científicas Relevantes</h2>
+        </div>
+        <div class="card-body">
+            <h3>1. Dormir 4h e "compensar" com 8h não é igual a dormir 6h todo dia: a variação cobra na memória</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Effect of Intraindividual Variability in Sleep on Long-Term Memory Encoding in Sleep-Restricted Individuals"</li>
+<li><strong>Data de Publicação:</strong> online em 23/11/2026 (<em>Journal of Sleep Research</em>)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1111/jsr.70521" target="_blank">10.1111/jsr.70521</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43074170/" target="_blank">Resumo no PubMed</a> · <a href="https://clinicaltrials.gov/study/NCT04731662" target="_blank">Registro do ensaio NCT04731662</a></li>
+<li><strong>Status:</strong> Revisado por pares. Ensaio controlado em laboratório, registrado antes de começar. Li o resumo completo, não o artigo.</li>
+<li><strong>Achado:</strong> A equipe do Centro de Sono e Cognição da Universidade Nacional de Singapura (Dian Lin, June Lo e colegas) colocou <strong>44 jovens de 21 a 26 anos</strong> em três rotinas por cinco noites: 8h na cama por noite (controle), 6h fixas por noite (sono curto estável) ou <strong>8-4-8-4-6h</strong> (sono curto variável). As duas rotinas curtas somam a mesma quantidade de sono. Depois da quinta noite, todos memorizaram fotos. O teste de memória veio <strong>dois dias depois, após duas noites de 8h para recuperar</strong>. Mesmo assim, o grupo do sono variável lembrou pior: ficou mais vezes "em dúvida" diante de fotos vistas e não vistas (p = 0,05 e 0,09, no limite da significância). O grupo de 6h fixas não teve prejuízo mensurável e até acertou mais ao rejeitar fotos novas (p = 0,04). Os autores concluem que, quando a duração do sono varia muito de uma noite para outra, a memória "é codificada com menos força" e a incerteza aparece na hora de lembrar, <strong>mesmo depois de dormir bem de novo</strong>.</li>
+<li><strong>Implicação prática:</strong> Para a seguidora que vara a noite na terça e "paga" na quarta: o cérebro não faz essa conta. O estudo sugere que a regularidade protege o aprendizado mais do que a média de horas. É argumento direto para horário fixo de dormir, mesmo em semana apertada. <strong>Ressalvas:</strong> 44 pessoas, jovens, sem filhos pequenos; os efeitos foram pequenos e um deles ficou em p = 0,09. O estudo mediu memória de fotos, não desempenho no trabalho. Não dá para generalizar para mães com bebê, cuja variação de sono não é escolha.</li>
+<li><strong>Cruzamento com o vault:</strong> <code>B02 Resources/Comportamentos/SONO/Sono.md</code> já traz a fórmula <strong>QQRT</strong> (Quantidade, Qualidade, Regularidade e Timing) e diz que "a Regularidade é um dos pilares mais importantes da saúde", com dado de mortalidade. <code>C01 Aulas MIB/Aula 6 - Rotina e Agenda.md</code> tem a linha "sono irregular = emoções bagunçadas = rotina quebrada". O estudo dá o experimento controlado que faltava para a parte da memória. O briefing de 17/11 tratou sono irregular pelo lado da ansiedade e solidão; hoje é o lado cognitivo.</li>
+</ul>
+<h3>2. O sono pode parecer normal e, mesmo assim, a memória não ser gravada</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "An acetylcholine-inhibited sleep-active hippocampal interneuron orchestrates memory consolidation"</li>
+<li><strong>Data de Publicação:</strong> 2026 (<em>Neuron</em>); divulgação em 07/11/2026</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1016/j.neuron.2026.09.031" target="_blank">10.1016/j.neuron.2026.09.031</a> · <a href="https://medicalxpress.com/news/2026-11-mask-memory-problems.html" target="_blank">Medical Xpress (07/11/2026)</a></li>
+<li><strong>Status:</strong> Revisado por pares. <strong>Estudo em camundongos.</strong> Li a matéria de divulgação, não o artigo.</li>
+<li><strong>Achado:</strong> O grupo de Min Xu e Wanling Peng (Instituto de Neurociência da Academia Chinesa de Ciências; primeiro autor Yili Feng) identificou no hipocampo, a área que grava memórias novas, um tipo de neurônio inibitório que <strong>fica mais ativo justamente no sono profundo</strong>, quando a acetilcolina cai. Esses neurônios controlam as "ondulações" (ripples), rajadas rápidas de atividade que reorganizam a memória durante o sono. Quando os pesquisadores desligaram esses neurônios logo depois do aprendizado, os animais <strong>não lembraram</strong> onde um objeto estava, nem reconheceram um animal conhecido. O detalhe que importa: <strong>os registros de sono desses animais pareciam normais.</strong> Tempo dormido e ondas cerebrais gerais não mudaram. Só a consolidação falhou. Desligar os mesmos neurônios durante a vigília ou o sono REM não teve o mesmo efeito.</li>
+<li><strong>Implicação prática:</strong> Dá base para uma ideia que a Carol já ensina: dormir "o suficiente" não é o mesmo que o sono fazer o trabalho dele. A qualidade do sono profundo é o que grava o dia. <strong>Ressalvas:</strong> camundongos machos adultos. A matéria diz que existe uma população parecida de células em dados de cérebro humano, mas que "seu papel no sono e na memória humana ainda não foi estabelecido". Não existe aplicação prática direta nem exame para isso.</li>
+<li><strong>Cruzamento com o vault:</strong> <code>Sono.md</code> descreve a fase N3 como sono de ondas lentas, essencial para limpeza e para a consolidação das memórias. <code>B02 Resources/Mentalidade/Memórias.md</code> é a nota de apoio sobre memória. O briefing de 26/11 trouxe o lado da "limpeza" do sono profundo (ondas de líquor); hoje é o lado da gravação.</li>
+</ul>
+<h3>3. Como o estresse crônico empurra o cérebro para o piloto automático: a revisão do ano sobre hábitos</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Capturing Habits in Humans: Neural Circuitry, Computations, and Clinical Mechanisms"</li>
+<li><strong>Data de Publicação:</strong> 11/11/2026 (<em>Journal of Neuroscience</em>)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1523/JNEUROSCI.1241-26.2026" target="_blank">10.1523/JNEUROSCI.1241-26.2026</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43015113/" target="_blank">Resumo no PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13757270/" target="_blank">Texto completo em acesso aberto (PMC)</a></li>
+<li><strong>Status:</strong> Revisão narrativa, revisada por pares, em acesso aberto. Li o resumo.</li>
+<li><strong>Achado:</strong> Autores do Caltech, UCLA, Berkeley, Iowa e do Centro Cajal (Madri) juntaram o que se sabe sobre como o cérebro alterna entre dois modos de agir: o <strong>dirigido a objetivos</strong> (penso no resultado e escolho) e o <strong>habitual</strong> (repito o que sempre fiz). O ponto que mais rende: <strong>o estresse crônico altera as entradas do estriado</strong>, uma estrutura dos núcleos da base, e "enviesa o aprendizado para o controle habitual". Ou seja, sob estresse prolongado, o cérebro aprende mais pela repetição e menos pela consequência. A revisão também cobre a inflexibilidade habitual no transtorno obsessivo-compulsivo, a "inibição habitual" (o hábito de evitar) e um dado de método: os testes antigos de laboratório eram pouco sensíveis, e hoje <strong>celulares e wearables</strong> permitem acompanhar hábitos se formando na vida real.</li>
+<li><strong>Implicação prática:</strong> Explica, com circuito, por que a seguidora exausta "sabe o que deveria fazer" e continua fazendo o de sempre. Não é falta de informação: o estresse muda qual sistema está no comando. A saída que a revisão aponta é reduzir a carga de estresse e desenhar o ambiente, não "ter mais força de vontade". <strong>Ressalvas:</strong> revisão, não experimento novo. Parte da base sobre estresse e estriado vem de estudos em animais. Não traz protocolo pronto.</li>
+<li><strong>Cruzamento com o vault:</strong> <code>B02 Resources/Neurobiologia/ENCÉFALO/CÉREBRO/Estriado Dorsal.md</code> já define o estriado dorsal como central "na aprendizagem de hábitos" e na "tomada de decisão baseada em recompensa"; <code>Núcleos da base.md</code> e <code>Sistema Dopaminérgico (Sistema de Recompensas).md</code> completam. O briefing de 17/11 trouxe o estudo de hábitos em estudantes (da intenção à automaticidade). Esta revisão dá o mecanismo por trás: estresse crônico como combustível do automático.</li>
+</ul>
+<p><strong>Atualização do briefing de ontem.</strong> O estudo da <em>Nature Communications</em> que ficou no Alerta de Ruído de 26/11 por falta de acesso agora tem resumo lido (via Crossref): <a href="https://doi.org/10.1038/s41467-026-79544-z" target="_blank">"Episodic memory consolidation by reactivation of human concept neurons during sleep reflects contents, not sequence of events"</a>, publicado em 22/11/2026, <a href="https://www.biorxiv.org/content/10.64898/2026.01.10.698827v1" target="_blank">versão preprint aberta no bioRxiv</a>. A equipe de Bonn (Florian Mormann) registrou <strong>1.415 neurônios</strong> em pacientes neurocirúrgicos que aprenderam uma história. Durante o sono profundo, os neurônios que representam cada conceito da história (pessoas, objetos) foram reativados juntos, sobretudo nas ondulações do hipocampo. <strong>Mas a ordem da reativação não seguiu a ordem da história.</strong> Em humanos, o sono reativa o conteúdo, não a sequência. Já pode ser usado; é tema de curiosidade, não de aplicação.</p>
+        </div>
+    </section>
+
+    <section class="card card-trends">
+        <div class="card-header">
+            <span class="icon">📈</span>
+            <h2>Top 3 Tendências para Conteúdo Agora</h2>
+        </div>
+        <div class="card-body">
+            <h3>1. Telas e cérebro adolescente: dois estudos finlandeses, no mesmo mês, com conclusões opostas</h3>
+<ul>
+<li><strong>Tema:</strong> Como ler uma manchete de "telas encolhem o cérebro" sem entrar em pânico nem descartar.</li>
+<li><strong>Por que está em alta:</strong> A cobertura internacional de 21 a 24/11 (Digital Trends, Earth.com, Daily Beirut) repercutiu um estudo da Universidade da Finlândia Oriental publicado em 07/11 na <em>NeuroImage: Reports</em>: em <strong>44 adolescentes de 16 a 19 anos</strong>, mais tempo de tela e de celular/tablet se associou a <strong>menor volume no lobo temporal medial</strong> (memória e aprendizado) e a <strong>maior volume em áreas frontais</strong> ligadas a atenção, memória de trabalho e planejamento. Uma semana antes (17/11), o ScienceDaily divulgou outro estudo da mesma coorte finlandesa (PANIC), que acompanhou crianças por oito anos e achou que <strong>mais tela na infância andou junto com melhor raciocínio na adolescência</strong>. Os dois circulam agora como "prova" de lados opostos.</li>
+<li><strong>Ângulo para Carol:</strong> Carrossel para mães: "O que esses dois estudos dizem de verdade". Tela 1: as duas manchetes lado a lado. Telas seguintes: 44 pessoas, estudo transversal (foto de um momento), seleção por teste de corrida, sem separar jogo de rede social, dados de 2018-2019. Fecho: o que a ciência sustenta hoje é que <strong>tipo de uso e hora do dia importam mais que o número bruto de horas</strong>. Apoio em <code>B02 Resources/Maternidade/</code>. <strong>Ressalvas:</strong> nenhum dos dois estudos prova causa. O da ressonância tem os limites acima; o de oito anos não mediu estrutura cerebral.</li>
+<li><strong>Gancho sugerido:</strong> "Saíram dois estudos sobre tela e cérebro adolescente. Um diz que encolhe. O outro diz que ajuda. Os dois são do mesmo país, do mesmo mês. Eu li os dois."</li>
+<li><strong>Fonte:</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13763068" target="_blank">Artigo completo (PMC)</a> · DOI <a href="https://doi.org/10.1016/j.ynirp.2026.100431" target="_blank">10.1016/j.ynirp.2026.100431</a> · <a href="https://www.digitaltrends.com/cool-tech/screen-time-teenage-brain-structure-study/" target="_blank">Digital Trends</a> · <a href="https://www.sciencedaily.com/releases/2026/11/261116014725.htm" target="_blank">ScienceDaily, estudo de 8 anos (17/11/2026)</a> · <a href="https://www.inc.com/lucia-auerbach/children-with-more-screen-time-did-not-score-worse-on-cognitive-tests-scored-better/91391749" target="_blank">Inc. sobre o mesmo estudo</a></li>
+</ul>
+<h3>2. O "susto" na hora de pegar no sono: espasmos frequentes andam com ansiedade e insônia</h3>
+<ul>
+<li><strong>Tema:</strong> Os sleep starts (espasmos hípnicos), aquele tranco que acorda a pessoa quando ela está quase dormindo.</li>
+<li><strong>Por que está em alta:</strong> Estudo publicado em 11/11 na <em>PLOS Mental Health</em> (Universidade de Salzburgo e colegas) virou matéria em vários países até 13/11 e segue circulando em perfis de sono. Pesquisa online com <strong>194 adultos</strong> da Áustria e Alemanha: quem tem o tranco <strong>pelo menos uma vez por semana</strong> relatou pior qualidade de sono, mais insônia e mais ansiedade do que quem raramente tem. Os espasmos aumentaram em períodos de estresse psicológico; a falta de sono em si pesou menos. Segundo a Academia Americana de Medicina do Sono, citada na cobertura, 60% a 70% das pessoas já tiveram.</li>
+<li><strong>Ângulo para Carol:</strong> Reel de curiosidade com virada prática: o tranco é normal e não é doença; o que o estudo sugere é que a <strong>frequência</strong> funciona como termômetro de tensão. Ponte com <code>Sono.md</code> (higiene do sono, regularidade) e com a nota <code>Ansiedade.md</code>. <strong>Ressalvas:</strong> transversal, autorrelato, amostra pequena; os autores dizem que não sabem se a ansiedade causa os espasmos ou o contrário. As fontes divergem sobre depressão: uma diz que não houve associação, outra diz que houve. Não prometer "cura".</li>
+<li><strong>Gancho sugerido:</strong> "Sabe aquele tranco que te acorda quando você tá quase dormindo? Um estudo olhou quem tem isso toda semana. E o que apareceu junto não foi cansaço."</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1371/journal.pmen.0000737" target="_blank">10.1371/journal.pmen.0000737</a> · <a href="https://www.eurekalert.org/news-releases/1150766" target="_blank">Release (EurekAlert, 11/11/2026)</a> · <a href="https://neurosciencenews.com/hypnic-jerks-sleep-anxiety-32407/" target="_blank">Neuroscience News</a> · <a href="https://www.medicaldaily.com/sleep-starts-hypnic-jerks-anxiety-insomnia-study-481232" target="_blank">Medical Daily, com a ressalva de causalidade</a></li>
+</ul>
+<h3>3. Black Friday é hoje. O conteúdo que falta não é "como não cair": é o sábado depois</h3>
+<ul>
+<li><strong>Tema:</strong> O arrependimento pós-compra como fenômeno emocional, não financeiro.</li>
+<li><strong>Por que está em alta:</strong> A data é hoje (27/11). A Forbes Brasil publicou em 25/11 uma matéria de saúde cruzando os números do varejo com saúde mental. O dado que ainda não circulou nos reels: na pesquisa da CNDL com o SPC Brasil (outubro de 2026, 800 pessoas que compraram online), <strong>69% fizeram compra não planejada</strong>, <strong>58% dos que compram por impulso compraram depois de ver vídeo no Instagram, TikTok ou YouTube</strong> e <strong>59% relataram sentimentos negativos depois</strong> (arrependimento, culpa, incômodo com a própria falta de autocontrole). A psiquiatra Isabela Santana descreve o ciclo: tensão antes, alívio momentâneo, culpa depois. E uma frase que serve de tese: "Cobrar autocontrole de cada consumidor enquanto se industrializa o gatilho é uma conta que não fecha."</li>
+<li><strong>Ângulo para Carol:</strong> Black Friday já saiu em cinco briefings (03, 05, 13, 17 e 26/11), então <strong>não</strong> vale mais um "5 dicas para não cair". O que vale é postar no sábado ou domingo: "Se você comprou por impulso ontem, lê isso antes de se culpar." Ciência: o alívio da compra é o sistema de recompensa fazendo o trabalho dele (<code>Núcleo Accumbens.md</code>: "processamento de prazer, motivação, reforço"); a culpa depois é o outro sistema voltando a assumir. Em vez de culpa, a regra das 24 horas, que a matéria cita, vira hábito para a próxima data. Encaixa em Vida da Mulher Cristã sem moralismo: mordomia, não vergonha. <strong>Ressalvas:</strong> a Forbes não fala em cérebro nem dopamina; a ponte neurocientífica é da Carol, com base no vault. Os números de impulso variam muito conforme a pesquisa (de 6% a 69%), porque cada uma define "impulso" de um jeito.</li>
+<li><strong>Gancho sugerido:</strong> "Seis em cada dez pessoas que compraram por impulso ontem vão acordar hoje com culpa. Se você é uma delas, não é falta de caráter. É um ciclo. E ele tem nome."</li>
+<li><strong>Fonte:</strong> <a href="https://forbes.com.br/forbes-saude/2026/11/black-friday-2026-endividamento-saude-mental-compras-por-impulso/" target="_blank">Forbes Brasil (25/11/2026)</a> · <a href="https://www.nexus.fsb.com.br/estudos-divulgados/pesquisa-da-nexus-mapeia-habitos-de-consumo-historico-e-preferencia-dos-brasileiros-na-black-friday/" target="_blank">Pesquisa Nexus sobre hábitos na Black Friday</a> · <a href="https://timesbrasil.com.br/brasil/black-friday-2026-o-que-os-brasileiros-esperam-e-quanto-planejam-gastar/" target="_blank">Times Brasil: expectativas 2026</a></li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-hot">
+        <div class="card-header">
+            <span class="icon">🔥</span>
+            <h2>Temas Quentes no Instagram/YouTube (últimas 72h)</h2>
+        </div>
+        <div class="card-body">
+            <p>Sem acesso a métricas das plataformas, a lista vem de cobertura pública indexada. Não encontrei publicação dos perfis da BIBLIOTECA sobre os temas de hoje.</p>
+<p>1. <strong>Black Friday em formato live e "influenciador vendedor".</strong> O TikTok Shop esticou a campanha de 27/10 a 12/12 com R$ 100 milhões em cupons; o Magalu montou 14 horas de lives com mais de 40 influenciadores. Segundo levantamento da MarketingDrops citado pelo Meio & Mensagem, influenciadores captaram 74,8% das interações da Black Friday passada, contra 18,6% das marcas. O feed de hoje é vitrine. Conteúdo que não vende nada se destaca pelo contraste. <a href="https://mercadoeconsumo.com.br/30/09/2026/black-friday/tiktok-shop-brasil-vai-investir-r-100-milhoes-em-cupons-na-black-friday-2026/" target="_blank">Mercado & Consumo</a> · <a href="https://paraibabusiness.com.br/black-friday-2026-magalu-tiktok-shop-e-natura-apostam-em-lives-e-influenciadores/" target="_blank">Paraíba Business: lives do Magalu, TikTok Shop e Natura</a> · <a href="https://www.meioemensagem.com.br/womentowatch/black-friday-nao-se-ganha-em-novembro" target="_blank">Meio & Mensagem</a> · <a href="https://mundodomarketing.com.br/black-friday-2026-com-tiquete-menor-marcas-esticam-a-data-com-lives-e-humor" target="_blank">Mundo do Marketing</a></p>
+<p>2. <strong>Neuralink e a corrida com a China.</strong> Dois dias depois do aval da FDA (coberto em 26/11), a pauta virou geopolítica: em 25/11 a China criou em Wuhan um grupo de padronização de interfaces cérebro-computador, e em outubro assumiu a presidência do subcomitê internacional ISO/IEC do tema. Também circula o vídeo de um participante da Neuralink jogando GTA VI com o pensamento. Para a Carol, só vale como contexto; o ângulo regulatório já foi dado ontem. <a href="https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/" target="_blank">Engadget</a> · <a href="https://asiadaily.org/news/20386/" target="_blank">Asia Daily</a> · <a href="https://en.sedaily.com/world/2026/11/27/neuralink-wins-first-us-approval-for-brain-implant-trial" target="_blank">Seoul Economic Daily (27/11/2026)</a></p>
+<p>3. <strong>"A maioria dos neurônios não é especialista."</strong> Estudo da Universidade Columbia (Instituto Zuckerman) com mais de 14 mil neurônios em 43 regiões do córtex de camundongos, publicado na <em>Nature</em> e repercutido pelo ScienceDaily em 26/11: fora das áreas sensoriais primárias, a maior parte dos neurônios responde a várias coisas ao mesmo tempo. Curiosidade boa para story, com cuidado: é camundongo e é sobre o córtex, não sobre "multitarefa" humana. <a href="https://neurosciencenews.com/generalist-neurons-cortical-mapping-31055/" target="_blank">Neuroscience News</a> · <a href="https://zuckermaninstitute.columbia.edu/node/6052" target="_blank">Columbia Zuckerman Institute</a> · <a href="https://thetransmitter.org/neural-coding/most-neurons-in-mouse-cortex-defy-functional-categories/" target="_blank">The Transmitter</a></p>
+<p>4. <strong>"O IMC sozinho não conta a história" e o risco de demência.</strong> Estudo na <em>Neurology</em> (25/11/2026), com 6.542 britânicos e 12.402 chineses acompanhados por 8 a 12 anos: usando a definição europeia de obesidade (IMC + relação cintura-altura + condições associadas), mais de 80% de quem era "sobrepeso" pelo IMC passou a "obesidade", e esse grupo teve 93% mais chance de demência que quem tinha peso normal sem outras condições. Associação, não causa; peso medido só no início. Tema de saúde do cérebro para a seguidora de 40+, ou para falar dos pais dela. <a href="https://www.eurekalert.org/news-releases/1152702" target="_blank">Release (EurekAlert, 25/11/2026)</a></p>
+<p>5. <strong>Planner como objeto de desejo e "reset de vida" para 2027.</strong> Fim de novembro é quando o conteúdo de planejamento do ano seguinte começa a subir. Matéria do setor papeleiro atribui bilhões de visualizações no TikTok a vídeos de rotina e "reset de vida"; o levantamento de tendências da Shopify cita o ritual "5-9" (o que a pessoa faz das 17h às 21h depois do expediente). Dado fraco em volume, mas o movimento é sazonal e previsível. Bom momento para a Carol posicionar o planejamento de 2027 pelo lado da neurociência (hábito, não meta). <a href="https://escolarofficebrasil.com.br/como-o-tiktok-transformou-o-planner-em-objeto-de-desejo-e-o-que-isso-ensina-para-a-industria-de-papelaria/" target="_blank">Escolar Office Brasil</a> · <a href="https://www.shopify.com/br/blog/trends-do-tiktok" target="_blank">Shopify Brasil, trends do TikTok</a> · <a href="https://patriciabarao.substack.com/p/tendencias-2027-com-sotaque-brasileiro" target="_blank">Tendências 2027 com sotaque brasileiro (Patricia Barão)</a></p>
+        </div>
+    </section>
+
+    <section class="card card-alert">
+        <div class="card-header">
+            <span class="icon">⚠️</span>
+            <h2>Alerta de Ruído</h2>
+        </div>
+        <div class="card-body">
+            <ul>
+<li><strong>"A dopamina te faz comprar na Black Friday."</strong> Hoje o feed vai encher de vídeos repetindo isso. A versão simplificada (dopamina = prazer = impulso) circula desde matérias de 2024, e o próprio texto da Forbes de 25/11 não menciona cérebro. Se a Carol tocar no tema, a ponte neurocientífica precisa vir do vault (<code>Núcleo Accumbens.md</code>, <code>Dopamina.md</code>): dopamina é antecipação e aprendizado de recompensa, não "o hormônio do prazer". E evitar mais um "como não cair": já foram cinco briefings. <a href="https://www.correiobraziliense.com.br/mundo/2024/11/6999940-black-friday-como-ofertas-afetam-nosso-cerebro.html" target="_blank">Correio Braziliense / BBC (2024)</a></li>
+<li><strong>"Telas encolhem o cérebro do seu filho."</strong> As manchetes sobre o estudo finlandês (Earth.com, Digital Trends) estão mais confiantes que o estudo: 44 adolescentes, foto de um momento, seleção por teste físico, dados de 2018-2019, sem separar jogo de rede social. A própria cobertura admite que "isso não prova que rolar reels está encolhendo o cérebro de ninguém". Usar só com o contraponto do estudo de oito anos (Tendência 1). <a href="https://www.earth.com/science/brain-scans-reveal-a-surprising-pattern-in-teens-who-spend-more-time-on-screens/" target="_blank">Earth.com</a></li>
+<li><strong>"Gratidão reprograma seu cérebro" na semana do Thanksgiving.</strong> Textos de 2026 reciclam um estudo de 2017 (diário de gratidão por três semanas, mudança em região ligada ao altruísmo) e coberturas de 2018. Não há estudo novo de gratidão esta semana; o mais recente de 2026 é uma ressonância em repouso de abril, com 363 jovens, cujos resultados completos não localizei. Tema bom, mas o "reprograma" é exagero. <a href="https://www.weforum.org/stories/emerging-technologies/writing-a-daily-diary-can-literally-change-your-brain/" target="_blank">WEF, texto de 2018 recirculando</a> · <a href="https://greatergood.berkeley.edu/article/item/what_does_a_grateful_brain_look_like" target="_blank">Greater Good (Berkeley): o estudo original de gratidão e cérebro</a></li>
+<li><strong>"Psicodélicos quebram hábitos."</strong> Apareceu como manchete em agregador de 23/11, mas não achei o estudo por trás. As pesquisas de 2026 sobre psilocibina (UCSF em maio, Monash na <em>Nature</em> em agosto) falam de reorganização da atividade cerebral e humor, não de hábito. Não usar sem a fonte primária. <a href="https://www.news-medical.net/news/20260819/Worlds-largest-single-site-study-maps-brain-changes-under-psilocybin.aspx" target="_blank">News-Medical sobre o estudo da Monash (08/2026)</a></li>
+<li><strong>Sono "normal" com memória falhando (Descoberta 2) é camundongo.</strong> Não transformar em "seu sono parece bom mas seu cérebro não está gravando": o papel humano dessas células ainda não foi demonstrado.</li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-idea">
+        <div class="card-header">
+            <span class="icon">💡</span>
+            <h2>Ideia Rápida do Dia</h2>
+        </div>
+        <div class="card-body">
+            <ul>
+<li><strong>Tema:</strong> "Dormir 4h na terça e 8h na quarta não é igual a dormir 6h as duas noites." O que um estudo de laboratório mostrou sobre variação de sono e memória.</li>
+<li><strong>Formato:</strong> Reel de 60 a 75 segundos, falado direto para a câmera, com um card simples mostrando as três rotinas (8h fixas / 6h fixas / 8-4-8-4-6).</li>
+<li><strong>Gancho:</strong> "Você acha que dá pra 'compensar' a noite ruim dormindo mais no dia seguinte? Um estudo testou exatamente isso. E a sua memória discorda."</li>
+<li><strong>Desenvolvimento (MAS / PORTANTO):</strong> 44 pessoas, cinco noites, mesma quantidade de sono nos dois grupos de sono curto. <strong>MAS</strong> só o grupo que variou (4h numa noite, 8h na outra) lembrou pior das fotos, e isso dois dias depois, já com duas noites inteiras de recuperação. Quem dormiu 6h fixas não teve prejuízo. <strong>PORTANTO</strong>, para o cérebro gravar o que você aprende, a regularidade do horário vale mais do que a média de horas. Fechar com a regra da <code>Aula 6</code>: sono irregular bagunça emoção e quebra rotina. <strong>CTA:</strong> "Qual é o seu horário fixo de dormir? Me conta nos comentários." Ressalva curta no texto da legenda: estudo pequeno, com jovens sem filhos.</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1111/jsr.70521" target="_blank">10.1111/jsr.70521</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43074170/" target="_blank">PubMed</a></li>
+</ul>
+        </div>
+    </section>
+    </div>
+    <div class="footer">
+        <p></p>
+    </div>
+</body>
+</html>
