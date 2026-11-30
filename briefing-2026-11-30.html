@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefing Diário — 2026-11-30</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+        :root {
+            --bg: #FDF6F0;
+            --card-bg: #FFFFFF;
+            --text: #2D2420;
+            --text-light: #6B5B52;
+            --accent: #6b5548;
+            --accent-light: #8A6C5E;
+            --link: #4A7C6F;
+            --border: #E8DDD5;
+            --shadow: rgba(107, 85, 72, 0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .header .subtitle {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 8px var(--shadow);
+            overflow: hidden;
+            transition: box-shadow 0.2s;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 16px var(--shadow);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg);
+        }
+
+        .card-header .icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .card-header h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        .card-science .card-header { background: #F0F4F8; border-color: #B8C9D9; }
+        .card-trends .card-header { background: #FFF5EC; border-color: #E8C9A8; }
+        .card-hot .card-header { background: #FFF0EC; border-color: #E8A898; }
+        .card-alert .card-header { background: #FFFAEC; border-color: #E8D498; }
+        .card-idea .card-header { background: #ECFAF0; border-color: #98D4A8; }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin: 1.5rem 0 0.75rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        h3:first-child {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 0.75rem;
+            color: var(--text);
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        li::before {
+            content: '\203A';
+            position: absolute;
+            left: 0;
+            color: var(--accent-light);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        strong {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--link);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: var(--link);
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent-light);
+            padding: 0.75rem 1rem;
+            margin: 1rem 0;
+            background: var(--bg);
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+            color: var(--text-light);
+        }
+
+        code {
+            background: var(--bg);
+            padding: 0.15rem 0.4rem;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            .header { padding: 2rem 1rem; }
+            .header h1 { font-size: 1.6rem; }
+            .container { padding: 1rem; }
+            .card-body { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Briefing Diário — 2026-11-30</h1>
+        <div class="subtitle">Pesquisa de tendencias para @carolbxfrazao</div>
+    </div>
+    <div class="container">
+        
+    <section class="card card-science">
+        <div class="card-header">
+            <span class="icon">🔬</span>
+            <h2>Descobertas Científicas Relevantes</h2>
+        </div>
+        <div class="card-body">
+            <h3>1. Folga que não descansa: ruminar cansa, e o cansaço puxa mais ruminação</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Tired of thinking? Think again! An experience-sampling study of bidirectional dynamics between rumination and mental fatigue in athletes"</li>
+<li><strong>Data de Publicação:</strong> online em 18/11/2026 (<em>Psychology of Sport and Exercise</em>)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1016/j.psychsport.2026.103282" target="_blank">10.1016/j.psychsport.2026.103282</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43051609/" target="_blank">Resumo no PubMed (PMID 43051609)</a></li>
+<li><strong>Status:</strong> Revisado por pares. Estudo de amostragem de experiência (as pessoas respondem várias vezes durante o dia, no dia a dia real), por quatro semanas. Li o resumo, não o artigo completo.</li>
+<li><strong>Achado:</strong> <strong>134 atletas competitivos</strong> responderam, nos dias de folga, quanto estavam ruminando (pensando repetidamente no esporte, nos erros, no desempenho) e quanto estavam mentalmente cansados. As duas coisas se alimentam: a ruminação aumenta o cansaço mental, e o cansaço acumulado aumenta a chance de ruminar de novo. Os autores chamam isso de "círculo vicioso". O caminho <strong>ruminação → cansaço foi mais forte</strong> do que o contrário. E um detalhe importante: o efeito foi maior em quem tem <strong>"preocupações perfeccionistas"</strong>, ou seja, autocrítica e medo de ser avaliada. Já o perfeccionismo de "querer fazer bem feito" (padrões altos) não mudou nada.</li>
+<li><strong>Implicação prática:</strong> Descanso não se mede só em horas paradas. Um domingo inteiro "de folga" gasto revisando mentalmente o que deu errado na semana pode deixar a pessoa tão cansada quanto um dia de trabalho. E quem é mais dura consigo mesma é mais vulnerável a esse ciclo. <strong>Ressalvas:</strong> a amostra é de atletas, não de mães ou profissionais; o país dos participantes não aparece no resumo; é associação no tempo, não experimento.</li>
+<li><strong>Cruzamento com o segundo cérebro:</strong> a nota <code>Mecanismo Desadaptativo</code> já define ruminação como "pensamento repetitivo e improdutivo sobre problemas ou emoções", e a nota <code>Perfeccionismo</code> trata o lado da autocrítica. O estudo novo acrescenta o custo energético: ruminar cansa.</li>
+</ul>
+<h3>2. "Só mais um vídeo": a procrastinação na hora de dormir de ontem prevê a de hoje</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Understanding daily bedtime procrastination using generalized linear mixed model trees: A daily diary approach"</li>
+<li><strong>Data de Publicação:</strong> aceito em 09/11/2026, indexado no PubMed em 26/11/2026 (<em>Applied Psychology: Health and Well-Being</em>, edição de dezembro)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1111/aphw.70264" target="_blank">10.1111/aphw.70264</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43096691/" target="_blank">Resumo no PubMed (PMID 43096691)</a></li>
+<li><strong>Status:</strong> Revisado por pares. Análise secundária de um diário de 30 dias seguidos. Li o resumo, não o artigo completo.</li>
+<li><strong>Achado:</strong> <strong>160 universitários</strong> (57% mulheres, média de 20 anos) registraram todos os dias, por um mês, o uso problemático do celular, o autocontrole, a atividade física, o bem-estar e quanto adiaram a hora de ir dormir sem motivo. Os níveis mais altos de procrastinação na hora de dormir apareceram na combinação de: <strong>autocontrole mais baixo</strong> no geral, <strong>ter procrastinado na noite anterior</strong>, <strong>uso problemático de celular</strong> mais alto no geral e <strong>menos atividade física moderada naquele dia</strong> (em comparação com a média da própria pessoa).</li>
+<li><strong>Implicação prática:</strong> Adiar a hora de dormir se comporta como hábito: uma noite puxa a outra. Também ajuda a entender o que muda de um dia para o outro: nos dias em que a pessoa se mexe menos do que costuma, ela adia mais. Isso não prova que exercício resolve, mas dá uma pista concreta para testar. <strong>Ressalvas:</strong> jovens universitários, não mulheres de 25 a 45 com filhos; o país não aparece no resumo; é correlação.</li>
+<li><strong>Cruzamento com o segundo cérebro:</strong> conversa com a nota <code>Procrastinação</code> (o ciclo da procrastinação) e com as aulas de sono (<code>Aula 34 - Protocolo de Sono</code>). O sono já saiu em vários briefings deste mês (26 e 27/11), mas pelo lado da regularidade e da memória. Este estudo é sobre <strong>autocontrole e hábito</strong>, não sobre horas de sono.</li>
+</ul>
+<h3>3. A mesma casa não é a mesma casa para cada filho: o "caos" em volta de cada criança</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Child chaos: parent-reported sibling differences in chaos at home in association with externalising and internalising behaviours"</li>
+<li><strong>Data de Publicação:</strong> online em 20/11/2026 (<em>Journal of Child Psychology and Psychiatry</em>)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1111/jcpp.70271" target="_blank">10.1111/jcpp.70271</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43061790/" target="_blank">Resumo no PubMed (PMID 43061790)</a> · <a href="https://www.psypost.org/even-modest-sibling-differences-in-perceived-home-chaos-track-with-conduct-problems-and-restlessness/" target="_blank">Cobertura da PsyPost (29/11/2026)</a></li>
+<li><strong>Status:</strong> Revisado por pares. Os próprios autores chamam de estudo <strong>preliminar</strong>, com dados de um único momento. Li o resumo e a cobertura da PsyPost.</li>
+<li><strong>Achado:</strong> Bonamy Oliver e Emily Midouhas ouviram <strong>mães de 261 famílias do Reino Unido</strong>, cada uma com dois filhos de <strong>3 a 11 anos</strong> (522 crianças). Em vez de perguntar sobre o "caos" da casa em geral (barulho, correria, falta de rotina), pediram que a mãe avaliasse o caos "para e em volta" de <strong>cada filho</strong>. O caos da casa como um todo andou junto tanto com comportamentos "para fora" (agitação, desobediência, problemas de conduta) quanto "para dentro" (ansiedade, tristeza). Já o <strong>caos específico de um filho</strong>, quando um irmão vive mais desorganização à sua volta do que o outro, andou junto <strong>só com os comportamentos "para fora"</strong>. Segundo a PsyPost, o caos da casa explicou cerca de 10% da variação na agitação e na conduta, e a diferença entre irmãos acrescentou cerca de 5%.</li>
+<li><strong>Implicação prática:</strong> Dois irmãos na mesma casa podem viver rotinas bem diferentes: o mais novo que sempre está no meio da correria, o mais velho que é levado de um lado para o outro. Olhar para a rotina <strong>de cada filho</strong> é diferente de olhar para a rotina da casa. <strong>Ressalvas:</strong> a mesma mãe avaliou os dois filhos lado a lado (o que pode distorcer); só um momento no tempo, então não dá para saber o que causa o quê; amostra majoritariamente branca e com ensino superior.</li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-trends">
+        <div class="card-header">
+            <span class="icon">📈</span>
+            <h2>Top 3 Tendências para Conteúdo Agora</h2>
+        </div>
+        <div class="card-body">
+            <h3>1. "Mulher é melhor em multitarefa?" O estudo diz que não. A diferença está em outro lugar</h3>
+<ul>
+<li><strong>Tema:</strong> Por que parece que as mulheres dão conta de várias coisas ao mesmo tempo.</li>
+<li><strong>Por que está em alta:</strong> O ScienceDaily republicou em <strong>26/11/2026</strong> o release da Fundação BIAL com a manchete "O motivo surpreendente pelo qual as mulheres parecem melhores em multitarefa". O artigo é de <strong>maio de 2026</strong> (<em>Psychological Research</em>, online em 15/05/2026). No estudo, <strong>41 homens e 37 mulheres</strong> fizeram cinco tarefas ao mesmo tempo, imitando a vida real (seguir receita, procurar telefone, ligar números a letras, prestar atenção em palavras de um slideshow e responder perguntas de uma conversa a cada 20 segundos). Homens e mulheres foram <strong>iguais em quatro das cinco</strong>. A única diferença: os homens <strong>deixaram de responder a conversa mais de duas vezes mais</strong> que as mulheres. Depois, 160 pessoas assistiram aos vídeos e acharam as mulheres mais no controle, melhores e menos estressadas, e essa impressão veio principalmente da conversa.</li>
+<li><strong>Ângulo para Carol:</strong> Carrossel ou reel. A tese é provocativa e acolhedora ao mesmo tempo: "Você não é melhor em multitarefa. Você só não se permite ignorar ninguém." Encaixa direto em carga mental e na palestra <code>A Mulher que Não Para - ELAH 2026</code> (Bloco 3, "A falácia da multitarefa") e na nota <code>Neurociência da Atenção e do Foco</code> ("multitarefa é um termo impróprio para alternância de tarefas"). <strong>Atenção, com muito carinho:</strong> a palestra diz que "o cérebro feminino tem maior conectividade entre os hemisférios, o que facilita transitar entre contextos". O resumo deste estudo afirma que <strong>não há diferenças consistentes entre os sexos na capacidade de multitarefa</strong>. Vale a Carol revisar essa frase antes da próxima vez que apresentar a palestra. <strong>Ressalvas:</strong> 78 pessoas, em laboratório; os autores dizem que a explicação ("mulheres tendem a se engajar mais na conversa") não foi testada diretamente.</li>
+<li><strong>Gancho sugerido:</strong> "Mulher é melhor em multitarefa? Um estudo testou. E a diferença não estava onde você imagina."</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1007/s00426-026-02279-5" target="_blank">10.1007/s00426-026-02279-5</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42138759/" target="_blank">PubMed (PMID 42138759)</a> · <a href="https://www.sciencedaily.com/releases/2026/11/261125045306.htm" target="_blank">ScienceDaily (26/11/2026)</a></li>
+</ul>
+<h3>2. O movimento que você escolhe e o movimento que é obrigação não contam igual para o cérebro</h3>
+<ul>
+<li><strong>Tema:</strong> Atividade física no lazer x atividade física no trabalho, e o risco de demência.</li>
+<li><strong>Por que está em alta:</strong> A Universidade do Sul da Califórnia (USC) soltou release, e o ScienceDaily publicou em <strong>27/11/2026</strong> com a manchete "Um tipo de atividade física está ligado a risco 20% maior de demência". O artigo é uma revisão sistemática com meta-análise na <em>The Lancet Public Health</em>, indexada em <strong>18/08/2026</strong>: <strong>74 estudos, 4,2 milhões de pessoas</strong>, acompanhamento mediano de <strong>10 anos</strong>. Atividade física no <strong>lazer</strong> se associou a <strong>risco 24% menor</strong> de demência (RR 0,76). Atividade física <strong>no trabalho</strong> se associou a <strong>risco 20% maior</strong> (RR 1,20, 5 estudos). Deslocamento ativo (2 estudos): 10% maior. Atividade doméstica (só 1 estudo): 15% menor. Olha que interessante: a pesquisa teve financiamento de agências brasileiras (FAPERGS, CNPq e Ministério da Saúde).</li>
+<li><strong>Ângulo para Carol:</strong> YouTube ou carrossel para o público 40+ e para quem cuida dos pais. "Eu me mexo o dia inteiro, não preciso de academia" é uma frase que a seguidora repete. O estudo não diz que trabalho físico faz mal ao cérebro: os próprios autores pedem <strong>acesso a espaços seguros para exercício, tempo de lazer adequado e medidas de proteção no trabalho</strong>. A leitura honesta é que o movimento que vem com cansaço, pressa e falta de controle parece não ter o mesmo efeito do movimento escolhido. Conecta com a nota <code>Exercício físico</code> e com o Protocolo 7 de <code>MC MIB 07 - Protocolos de Produtividade</code>. <strong>Ressalvas:</strong> estudos observacionais, atividade relatada pelas próprias pessoas, 93% dos estudos de países ricos e certeza da evidência classificada pelos autores como <strong>muito baixa a baixa</strong>. Não dá para dizer "faxina não conta"; o único estudo sobre trabalho doméstico apontou benefício.</li>
+<li><strong>Gancho sugerido:</strong> "Você passa o dia inteiro em pé, subindo e descendo escada, e acha que isso já é exercício? Para o cérebro, talvez não seja a mesma coisa."</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1016/S2468-2667%2826%2900142-8" target="_blank">10.1016/S2468-2667(26)00142-8</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42612650/" target="_blank">PubMed (PMID 42612650)</a> · <a href="https://www.sciencedaily.com/releases/2026/11/261125045246.htm" target="_blank">ScienceDaily (27/11/2026)</a> · <a href="https://today.usc.edu/why-you-move-not-just-how-often-could-affect-dementia-risk/" target="_blank">USC News</a></li>
+</ul>
+<h3>3. Cansada de manhã, acesa à noite: a depressão com "assinatura" de relógio biológico</h3>
+<ul>
+<li><strong>Tema:</strong> Um subtipo de depressão ligado ao ritmo circadiano (o relógio interno do corpo).</li>
+<li><strong>Por que está em alta:</strong> A Universidade de Sydney divulgou, e o ScienceDaily publicou em <strong>24/11/2026</strong> com a manchete "Cientistas descobrem novo tipo de depressão que antidepressivos comuns têm dificuldade de tratar". O artigo saiu no <em>British Journal of Psychiatry</em> em <strong>20/10/2026</strong>. No Estudo Australiano de Genética da Depressão, <strong>2.604 pessoas com depressão (23%)</strong> se encaixaram no perfil "circadiano": tinham pelo menos três de seis traços (jet lag social, piora conforme a estação do ano, meio do sono atrasado, perfil noturno, cansaço de manhã e sono excessivo). Esse grupo era <strong>80% de mulheres</strong>, com média de 38 anos, teve depressão mais cedo, sintomas mais graves, relatou <strong>pior resposta</strong> aos antidepressivos mais comuns (razão de chances 0,88 para os ISRS) e mais efeitos colaterais.</li>
+<li><strong>Ângulo para Carol:</strong> Reel ou carrossel educativo sobre cronotipo e humor, <strong>sem diagnóstico</strong>. A mensagem útil: o relógio biológico não regula só o sono, mexe também com o humor. A base já está no vault: <code>Aula 33 - Neurociência do Sono</code> (cronotipo e ritmo circadiano) e a nota <code>SONO</code> (o ritmo circadiano "fica perdido sem uma âncora fixa"). O público é exatamente o do estudo (mulheres, perto dos 38). <strong>Ressalvas:</strong> estudo transversal, resposta ao remédio relatada pela própria pessoa, participantes só de ascendência europeia, e os autores pedem <strong>replicação independente</strong> antes de usar o perfil na clínica. O release recomenda luz e melatonina, mas o estudo <strong>não testou</strong> nenhuma das duas. Sono já saiu nos briefings de 26 e 27/11; aqui o assunto é humor, não horas dormidas.</li>
+<li><strong>Gancho sugerido:</strong> "Se você acorda destruída e só começa a funcionar à noite, isso pode não ser preguiça. Pode ser o seu relógio biológico, e ele mexe com mais coisa do que o sono."</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1192/bjp.2026.10798" target="_blank">10.1192/bjp.2026.10798</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42901213/" target="_blank">PubMed (PMID 42901213)</a> · <a href="https://www.sciencedaily.com/releases/2026/11/261123005352.htm" target="_blank">ScienceDaily (24/11/2026)</a></li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-hot">
+        <div class="card-header">
+            <span class="icon">🔥</span>
+            <h2>Temas Quentes no Instagram/YouTube (últimas 72h)</h2>
+        </div>
+        <div class="card-body">
+            <p>Sem acesso a métricas das plataformas, a lista vem de cobertura pública indexada. Não encontrei publicação dos perfis da BIBLIOTECA sobre os temas de hoje.</p>
+<p>1. <strong>"Personalidade está no DNA?"</strong> A TV Sim Brasil publicou hoje (30/11) matéria sobre o maior estudo genético de personalidade já feito: <strong>1,14 milhão de pessoas, 1.260 variantes genéticas</strong> ligadas aos cinco grandes traços. O estudo é da <em>Nature</em> (setembro de 2026) e voltou a circular em português agora. O dado que importa para a Carol: as variantes comuns explicaram só <strong>cerca de 5% a 9%</strong> das diferenças de personalidade. Bom contraponto ao "eu sou assim e pronto". <a href="https://tvsimbrasil.com.br/brasil/saude/noticia/2026/11/30/maior-estudo-genetico-personalidade-revela-saude-mental" target="_blank">TV Sim Brasil (30/11/2026)</a> · <a href="https://www.pennmedicine.org/news/massive-study-maps-the-genetics-of-personality" target="_blank">Penn Medicine</a> · <a href="https://www.psypost.org/massive-study-of-over-a-million-people-identifies-hundreds-of-genetic-variants-linked-to-personality/" target="_blank">PsyPost</a></p>
+<p>2. <strong>Telas na primeira infância: "as duas idades mais sensíveis".</strong> O ScienceDaily republicou em 26/11 um estudo de Singapura (<em>World Journal of Pediatrics</em>, online em 03/06/2026) com <strong>502 crianças</strong>: mais tempo de tela <strong>com 1 ano</strong> e <strong>com 6 anos</strong> (início da escola) se associou a pior desempenho escolar aos 9 anos e pior memória de trabalho aos 10,5. Aos 2 e 3 anos, a associação não se manteve. Tema de mãe, com o aviso de que é associação, com tempo de tela relatado pelos pais. O tema das telas na adolescência saiu em 27/11; aqui é primeira infância. <a href="https://www.sciencedaily.com/releases/2026/11/261126033220.htm" target="_blank">ScienceDaily (26/11/2026)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42237043/" target="_blank">PubMed (PMID 42237043)</a></p>
+<p>3. <strong>Ler sozinha todo dia não é se isolar.</strong> A PsyPost (28/11) voltou a um estudo com <strong>31.935 adultos europeus de 54 anos ou mais</strong> (pesquisa SHARE): entre quem tem pouquíssimos confidentes, ler todo dia andou junto com <strong>menos solidão</strong>, mais do que atividades em grupo uma vez por mês. Palavras cruzadas e sudoku diários não mostraram o mesmo padrão. Os autores dizem que o efeito é modesto e que ler "não é cura mágica". Combina com o movimento de trocar a rolagem por atividade offline (o "brainstacking", já coberto em 03/11). <a href="https://www.psypost.org/psychology-says-reading-on-your-own-every-day-isnt-shutting-people-out-it-tracks-with-feeling-less-lonely-than-monthly-group-activities/" target="_blank">PsyPost (28/11/2026)</a> · <a href="https://doi.org/10.1177/02654075251382321" target="_blank">DOI do artigo, <em>Journal of Social and Personal Relationships</em></a></p>
+<p>4. <strong>Burnout chegando em dezembro.</strong> Amanhã começa o mês de fechamento de metas, e os números do ano já circulam: na pesquisa da Robert Half (outubro de 2026), <strong>59% dos brasileiros</strong> deram nota de 6 a 10 para o próprio nível de esgotamento, contra média de 48% nos países pesquisados. Os afastamentos por burnout passaram de <strong>1.760 em 2023 para 6.985 em 2025</strong>, segundo a CBN Ribeirão. Os números variam muito conforme o método (autoavaliação x afastamento oficial). Para a Carol, o gancho é a Descoberta 1: folga que não descansa. <a href="https://www.seudinheiro.com/2026/carreiras/saude-mental-no-trabalho-pesquisa-da-robert-half-mostra-os-4-fatores-que-mais-geram-burnout-no-pais-giov/" target="_blank">Seu Dinheiro: pesquisa Robert Half</a> · <a href="https://cbnribeirao.com.br/afastamentos-por-burnout-crescem-296-no-brasil-em-dois-anos/" target="_blank">CBN Ribeirão: afastamentos</a></p>
+        </div>
+    </section>
+
+    <section class="card card-alert">
+        <div class="card-header">
+            <span class="icon">⚠️</span>
+            <h2>Alerta de Ruído</h2>
+        </div>
+        <div class="card-body">
+            <ul>
+<li><strong>"Uma dose de psicodélico alivia a depressão em 48 horas."</strong> Manchete do ScienceDaily de 27/11. O estudo é um ensaio sueco publicado em <strong>maio de 2026</strong> (<em>JAMA Network Open</em>), com <strong>35 pessoas</strong>. O desfecho principal foi no <strong>dia 8</strong>. A melhora no dia 2 aparece só na escala respondida pelo próprio paciente (desfecho secundário). Na avaliação clínica, a vantagem sobre o placebo durou até o dia 42 e, em um ano, já não era significativa. Psilocibina foi dada junto com cinco sessões de apoio psicoterapêutico, em clínica. Não é tema para a Carol. <a href="https://pubmed.ncbi.nlm.nih.gov/42138922/" target="_blank">PubMed (PMID 42138922)</a> · <a href="https://www.sciencedaily.com/releases/2026/11/261126063324.htm" target="_blank">ScienceDaily (27/11/2026)</a> · <a href="https://www.psypost.org/a-single-dose-of-psilocybin-eased-depression-within-days-but-its-edge-over-placebo-faded-within-a-year/" target="_blank">PsyPost: a vantagem sobre o placebo sumiu em um ano</a></li>
+<li><strong>"Psilocibina e cetamina quebram hábitos rígidos."</strong> Manchete do Neuroscience News sobre estudo da <em>Science Advances</em> (20/11/2026). É em <strong>camundongos</strong>, numa tarefa de decisão perceptiva (escolher entre duas portas a partir de sinais de luz). O estudo não mede hábito. Continua valendo o alerta de 27/11: psicodélico não é atalho para mudar comportamento. <a href="https://pubmed.ncbi.nlm.nih.gov/43063260/" target="_blank">PubMed (PMID 43063260)</a> · <a href="https://neurosciencenews.com/psychedelics-decision-making-psychology-32440/" target="_blank">Neuroscience News</a></li>
+<li><strong>"Mulher nasceu multitarefa."</strong> O feed vai usar a manchete do ScienceDaily para reforçar o estereótipo. O estudo diz o contrário: capacidade igual, e a diferença está em não ignorar a conversa. Ver Tendência 1, inclusive o cuidado com a frase sobre conectividade entre hemisférios na palestra da ELAH.</li>
+<li><strong>"Descobriram uma nova depressão que remédio não trata."</strong> Exagero. A diferença de resposta é pequena (razão de chances 0,88), relatada pelo próprio paciente, e o estudo pede replicação. Ninguém deve parar ou trocar remédio por causa disso. Se a Carol tocar no tema, a frase de segurança é "converse com o seu médico". Ver Tendência 3.</li>
+<li><strong>"Faxina não conta como exercício."</strong> É a leitura apressada da Tendência 2. O único estudo sobre atividade doméstica apontou <strong>menor</strong> risco. O que se associou a risco maior foi a atividade física do trabalho, e os autores apontam as condições do trabalho, não o movimento em si.</li>
+<li><strong>"Estudo novo" que não é novo.</strong> Regra para esta semana: antes de usar qualquer manchete do ScienceDaily, conferir a data do artigo no PubMed. Cinco dos itens de "Mind & Brain" entre 24 e 29/11 são de artigos de maio a outubro.</li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-idea">
+        <div class="card-header">
+            <span class="icon">💡</span>
+            <h2>Ideia Rápida do Dia</h2>
+        </div>
+        <div class="card-body">
+            <ul>
+<li><strong>Tema:</strong> "Você tirou folga e voltou mais cansada? Talvez você não tenha descansado. Você ruminou." O que um estudo de quatro semanas mostrou sobre ruminação e cansaço mental.</li>
+<li><strong>Formato:</strong> Reel de 60 a 75 segundos, falado direto para a câmera. Pode virar carrossel de 5 telas com o ciclo desenhado (ruminação → cansaço → mais ruminação).</li>
+<li><strong>Gancho:</strong> "Você passou o domingo inteiro sem fazer nada e chegou na segunda exausta? Não foi o domingo que falhou. Foi a sua cabeça que não parou."</li>
+<li><strong>Desenvolvimento (MAS / PORTANTO):</strong> 134 atletas registraram, nos dias de folga, quanto ruminavam e quanto estavam mentalmente cansados. O corpo estava parado. <strong>MAS</strong> a cabeça não: quanto mais ruminavam, mais cansados ficavam, e quanto mais cansados, mais ruminavam. E quem tinha mais autocrítica caía mais fácil nesse ciclo. <strong>PORTANTO</strong>, descanso não é só parar o corpo; é dar um ponto final para os pensamentos que ficam girando. Fechar com uma ferramenta que a Carol já usa: o <strong>Despejo Mental</strong> da palestra ELAH (tirar da cabeça e colocar no papel), apresentado como sugestão prática da Carol, não como algo que o estudo testou. <strong>CTA:</strong> "Qual é o pensamento que mais roda na sua cabeça no domingo à noite? Me conta nos comentários." Ressalva curta na legenda: o estudo foi feito com atletas.</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1016/j.psychsport.2026.103282" target="_blank">10.1016/j.psychsport.2026.103282</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43051609/" target="_blank">PubMed (PMID 43051609)</a></li>
+</ul>
+        </div>
+    </section>
+    </div>
+    <div class="footer">
+        <p></p>
+    </div>
+</body>
+</html>
