@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Briefing Diário — 2026-12-01</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+        :root {
+            --bg: #FDF6F0;
+            --card-bg: #FFFFFF;
+            --text: #2D2420;
+            --text-light: #6B5B52;
+            --accent: #6b5548;
+            --accent-light: #8A6C5E;
+            --link: #4A7C6F;
+            --border: #E8DDD5;
+            --shadow: rgba(107, 85, 72, 0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--accent), var(--accent-light));
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .header .subtitle {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 8px var(--shadow);
+            overflow: hidden;
+            transition: box-shadow 0.2s;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 16px var(--shadow);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg);
+        }
+
+        .card-header .icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .card-header h2 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        .card-science .card-header { background: #F0F4F8; border-color: #B8C9D9; }
+        .card-trends .card-header { background: #FFF5EC; border-color: #E8C9A8; }
+        .card-hot .card-header { background: #FFF0EC; border-color: #E8A898; }
+        .card-alert .card-header { background: #FFFAEC; border-color: #E8D498; }
+        .card-idea .card-header { background: #ECFAF0; border-color: #98D4A8; }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin: 1.5rem 0 0.75rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        h3:first-child {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 0.75rem;
+            color: var(--text);
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        li::before {
+            content: '\203A';
+            position: absolute;
+            left: 0;
+            color: var(--accent-light);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        strong {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--link);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: var(--link);
+        }
+
+        blockquote {
+            border-left: 3px solid var(--accent-light);
+            padding: 0.75rem 1rem;
+            margin: 1rem 0;
+            background: var(--bg);
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+            color: var(--text-light);
+        }
+
+        code {
+            background: var(--bg);
+            padding: 0.15rem 0.4rem;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            .header { padding: 2rem 1rem; }
+            .header h1 { font-size: 1.6rem; }
+            .container { padding: 1rem; }
+            .card-body { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Briefing Diário — 2026-12-01</h1>
+        <div class="subtitle">Pesquisa de tendencias para @carolbxfrazao</div>
+    </div>
+    <div class="container">
+        
+    <section class="card card-science">
+        <div class="card-header">
+            <span class="icon">🔬</span>
+            <h2>Descobertas Científicas Relevantes</h2>
+        </div>
+        <div class="card-body">
+            <h3>1. Ser dura consigo mesma pesa mais do que faltar gentileza, e o caminho passa pela vergonha</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Self-compassion, self-coldness, and psychological distress: The mediating roles of guilt and shame in young adults"</li>
+<li><strong>Data de Publicação:</strong> online em 23/11/2026 (<em>Journal of Counseling Psychology</em>, da Associação Americana de Psicologia)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1037/cou0000906" target="_blank">10.1037/cou0000906</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43071465/" target="_blank">Resumo no PubMed (PMID 43071465)</a></li>
+<li><strong>Status:</strong> Revisado por pares. Questionário online, num único momento, analisado com modelagem de equações estruturais. Li o resumo, não o artigo completo.</li>
+<li><strong>Achado:</strong> <strong>363 universitários</strong> (média de 19 anos, de 18 a 29) responderam sobre dois jeitos de se tratar diante de um erro: a <strong>autocompaixão</strong> (tratar a si mesma com gentileza quando falha) e a <strong>"autofrieza"</strong> (tratar a si mesma com crítica e dureza quando falha). Os pesquisadores queriam saber qual dos dois pesa mais no sofrimento psicológico e por qual caminho. Resultado: <strong>a autofrieza previu o sofrimento com mais força do que a autocompaixão</strong>. E o que explica essa ligação é a <strong>vergonha</strong> ("eu sou errada"), <strong>não a culpa</strong> ("eu fiz algo errado"). Olha que interessante: um dos quatro autores é da <strong>Universidade Federal do Rio Grande do Sul</strong> (Cristian Zanon).</li>
+<li><strong>Implicação prática:</strong> A pergunta útil não é só "como ser mais gentil comigo?", mas "como parar de me atacar quando erro?". E a diferença entre culpa e vergonha não é detalhe: a culpa aponta para o comportamento, que dá para corrigir; a vergonha aponta para quem a pessoa é, e é ela que andou junto com o sofrimento. <strong>Ressalvas:</strong> jovens universitários, não mulheres de 25 a 45; o país da amostra não aparece no resumo; dados de um único momento, então é associação, não causa.</li>
+<li><strong>Cruzamento com o segundo cérebro:</strong> a nota <code>Vergonha</code> (ainda marcada como rascunho) já traz exatamente essa distinção: "Diferente da Culpa, que foca no comportamento ('fiz algo errado'), a vergonha foca no self ('eu sou errada')". O estudo dá o dado que falta para completar a nota. A nota <code>Perfeccionismo</code> recomenda "autocuidado e autocompaixão" ao identificar distorções cognitivas, e a nota <code>Procrastinação</code> diz "Não se envergonhe". Continua o fio do briefing de 30/11: lá, a ruminação cansou mais quem tinha "preocupações perfeccionistas" (autocrítica).</li>
+</ul>
+<h3>2. No primeiro ano depois do parto, a qualidade do sono foi o que mais andou junto com a saúde mental</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Associations of meeting the guidelines for 24-hour movement behaviors with depressive symptoms and perceived stress across the first postpartum year"</li>
+<li><strong>Data de Publicação:</strong> 20/11/2026 (<em>PLOS Mental Health</em>, acesso aberto)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1371/journal.pmen.0000785" target="_blank">10.1371/journal.pmen.0000785</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43063188/" target="_blank">Resumo no PubMed (PMID 43063188)</a></li>
+<li><strong>Status:</strong> Revisado por pares. Análise secundária de uma coorte (o estudo Postpartum 24/7), nos Estados Unidos. Li o resumo, não o artigo completo.</li>
+<li><strong>Achado:</strong> <strong>50 mulheres</strong> foram acompanhadas aos <strong>3, 6 e 12 meses depois do parto</strong>, com aparelho no corpo e questionário. Os pesquisadores conferiram quantas das recomendações das "24 horas" elas cumpriam (diretrizes canadenses de 2025 que juntam atividade física, tempo sentada, tela e sono) e compararam com sintomas de depressão e estresse percebido. O que apareceu: cumprir a recomendação de <strong>qualidade do sono</strong> se associou a <strong>menos sintomas depressivos e menos estresse</strong>; <strong>evitar tela antes de dormir</strong> se associou a <strong>menos estresse</strong>. Atividade física e tempo sentada, depois dos ajustes, <strong>não</strong> se associaram a nenhum dos dois. Somando tudo, <strong>cada recomendação a mais cumprida</strong> andou junto com escores menores de depressão e de estresse. Ao longo do ano, a duração do sono relatada (de 44% para 63% cumprindo a meta) e a eficiência do sono medida pelo aparelho (de 62% para 80%) melhoraram.</li>
+<li><strong>Implicação prática:</strong> Para a mãe no primeiro ano, a cobrança costuma ser "voltar a treinar". Neste estudo, o que mais pesou foi a <strong>qualidade</strong> do sono que ela consegue ter, e um hábito simples: deixar o celular longe antes de dormir. E o efeito parece somar: não precisa cumprir tudo, cada hábito a mais conta. <strong>Ressalvas:</strong> só 50 mulheres; é associação (quem está menos deprimida pode dormir melhor, e não o contrário); o resumo não diz nada sobre amamentação nem sobre rede de apoio.</li>
+<li><strong>Cruzamento com o segundo cérebro:</strong> não há nota de puerpério no Z-Teams; a palavra aparece só num roteiro de YouTube (<code>youtube-script (output)</code>). A nota <code>Felicidade</code> cita "privação de Sono na Maternidade" como exemplo de esforço de longo prazo. Sono saiu nos briefings de 26, 27 e 30/11, mas sempre fora da maternidade; aqui o recorte é o pós-parto.</li>
+</ul>
+<h3>3. Estudo brasileiro: bebês de mães "noturnas" também têm o relógio biológico mais tarde</h3>
+<ul>
+<li><strong>Título do estudo:</strong> "Self-reported maternal chronotype is associated with infants later entrained phase"</li>
+<li><strong>Data de Publicação:</strong> online em 26/11/2026 (<em>Sleep Medicine</em>, edição de fevereiro de 2027)</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1016/j.sleep.2026.109386" target="_blank">10.1016/j.sleep.2026.109386</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43111029/" target="_blank">Resumo no PubMed (PMID 43111029)</a></li>
+<li><strong>Status:</strong> Revisado por pares. Estudo da coorte brasileira CPAPI, com pesquisadores do Departamento de Fisiologia da <strong>Universidade Federal do Paraná</strong> e financiamento da FAPESP e da Fundação Maria Cecília Souto Vidigal. Li o resumo, não o artigo completo.</li>
+<li><strong>Achado:</strong> <strong>191 bebês de 6 meses</strong> usaram um actígrafo (um aparelhinho tipo relógio que registra movimento e sono). Os pesquisadores calcularam o "horário" do relógio biológico de cada bebê (o início do período de menor atividade e o ponto médio do sono) e compararam com o <strong>cronotipo da mãe</strong>, ou seja, se ela se considera mais matutina ou mais noturna. Resultado: os bebês de <strong>mães do tipo noturno</strong> tinham o relógio biológico <strong>mais atrasado</strong> do que os bebês de mães matutinas. Sexo do bebê e as outras variáveis analisadas não fizeram diferença.</li>
+<li><strong>Implicação prática:</strong> O ritmo do bebê já conversa com o ritmo da casa aos 6 meses. Os autores falam em "fatores familiares", que podem ser genéticos, de rotina e luz da casa, ou os dois; o estudo não separa. Para a mãe noturna, a leitura útil não é culpa, é informação: o horário em que a casa acende e apaga a luz pode estar entrando no relógio do bebê. <strong>Ressalvas:</strong> o cronotipo da mãe foi medido por <strong>uma única pergunta</strong> de questionário; o resumo traz só valores de p, sem o tamanho da diferença em minutos; é associação.</li>
+<li><strong>Cruzamento com o segundo cérebro:</strong> conversa direto com <code>Aula 33 - Neurociência do Sono</code> ("Cronotipo é o seu tipo biológico de ritmo"), com a nota <code>SONO</code> (seção Cronotipos) e com <code>Aula 34 - Protocolo de Sono</code>. O cronotipo apareceu no briefing de 30/11 pelo lado do humor da mulher adulta; aqui é o bebê.</li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-trends">
+        <div class="card-header">
+            <span class="icon">📈</span>
+            <h2>Top 3 Tendências para Conteúdo Agora</h2>
+        </div>
+        <div class="card-body">
+            <h3>1. Influencer de verdade ou feita por IA: para o corpo da mulher, deu no mesmo</h3>
+<ul>
+<li><strong>Tema:</strong> O efeito de influenciadoras virtuais (criadas por computador) na insatisfação com o corpo.</li>
+<li><strong>Por que está em alta:</strong> A PsyPost publicou em <strong>30/11/2026</strong>. O artigo é da <em>Body Image</em>, publicado online em <strong>junho de 2026</strong> (edição de setembro). <strong>303 mulheres adultas</strong> dos Estados Unidos, de <strong>18 a 74 anos (média de 37)</strong>, foram sorteadas para ver fotos de influenciadoras humanas, de influenciadoras virtuais ou de arquitetura. Na escala de insatisfação com o corpo (0 a 100), depois de ver as fotos: arquitetura <strong>30,1</strong>; influenciadoras humanas <strong>33,3</strong>; influenciadoras virtuais <strong>34,6</strong>. Os dois grupos de influenciadoras ficaram acima do controle, e a diferença entre humana e IA <strong>não foi significativa</strong>. Não houve diferença no rosto nem no interesse por cirurgia plástica. A idade <strong>não mudou</strong> o efeito: a mulher de 50 reagiu como a de 20.</li>
+<li><strong>Ângulo para Carol:</strong> Carrossel ou reel. A tese: o cérebro não precisa que a pessoa seja real para comparar. E o público da Carol está exatamente na média do estudo. <strong>Ressalvas:</strong> as participantes não foram avisadas de que as virtuais eram feitas por computador, então o estudo não testa o efeito de um rótulo "feito com IA"; foi só uma exposição rápida a fotos paradas; a autora sênior declara ter atuado como perita a favor de quem processa redes sociais (nenhuma parte do processo financiou o estudo).</li>
+<li><strong>Gancho sugerido:</strong> "Você sabe que aquela mulher do feed não existe. O seu corpo, mesmo assim, se sentiu pior depois de olhar para ela."</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1016/j.bodyim.2026.102130" target="_blank">10.1016/j.bodyim.2026.102130</a> · <a href="https://www.psypost.org/psychology-experiment-compares-how-real-and-computer-generated-influencers-affect-women-across-adulthood/" target="_blank">PsyPost (30/11/2026)</a></li>
+</ul>
+<h3>2. O cérebro percebe uma voz de IA em menos de um décimo de segundo</h3>
+<ul>
+<li><strong>Tema:</strong> Vozes clonadas por IA, ligações automáticas e o que o cérebro faz com elas.</li>
+<li><strong>Por que está em alta:</strong> Dois estudos sobre vozes de IA saíram na mesma semana. <strong>(a)</strong> Na <em>NeuroImage</em> (online em <strong>30/11/2026</strong>), <strong>40 pessoas</strong> ouviram frases em mandarim de <strong>12 falantes humanos e dos clones de IA dessas mesmas vozes</strong>, com eletroencefalograma (o exame que registra a atividade elétrica do cérebro). O cérebro separou voz humana de voz de IA <strong>em 92 milissegundos</strong> (tom confiante) e <strong>136 milissegundos</strong> (tom de dúvida), mesmo com a atenção voltada para outra coisa (reconhecer quem falava). A pista não foi o tom da voz, mas a energia nas frequências mais agudas (acima de 8 kHz), que o sistema de clonagem usado não reproduziu. <strong>(b)</strong> Na <em>PNAS</em> (publicado em <strong>17/11/2026</strong>, PsyPost em <strong>01/12/2026</strong>), cerca de <strong>4.300 adultos americanos</strong> receberam ligações de 2 a 3 minutos de uma IA tentando convencê-los sobre política. Voz masculina e voz feminina <strong>convenceram igual</strong>.</li>
+<li><strong>Ângulo para Carol:</strong> Reel curto de curiosidade, eixo neurociência + tecnologia. A mensagem: o cérebro capta detalhes que a consciência ainda não nomeou. <strong>Ressalvas:</strong> o estudo da NeuroImage usou <strong>um</strong> sistema de clonagem e <strong>uma</strong> língua; os próprios autores dizem que deepfakes feitos para imitar ao máximo podem não deixar a mesma pista; e o resumo mostra a diferença no sinal do cérebro, não que as pessoas acertaram conscientemente qual voz era IA. No estudo da PNAS, o fato de as mulheres terem mudado mais de opinião em média é <strong>associação observada</strong>, não efeito comprovado, e só dois temas foram testados.</li>
+<li><strong>Gancho sugerido:</strong> "Antes de você pensar 'essa voz é estranha', o seu cérebro já tinha percebido. E foi rápido: menos de um décimo de segundo."</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1016/j.neuroimage.2026.122377" target="_blank">10.1016/j.neuroimage.2026.122377</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43112987/" target="_blank">PubMed (PMID 43112987)</a> · DOI <a href="https://doi.org/10.1073/pnas.2615776123" target="_blank">10.1073/pnas.2615776123</a> · <a href="https://www.psypost.org/researchers-used-ai-phone-calls-to-test-whether-male-voices-are-more-politically-persuasive-with-surprising-results/" target="_blank">PsyPost (01/12/2026)</a></li>
+</ul>
+<h3>3. Sobrecarga no trabalho chega à cama pela ruminação. E a liderança pode amortecer</h3>
+<ul>
+<li><strong>Tema:</strong> Como o excesso de demandas vira noite mal dormida, e o papel de quem lidera.</li>
+<li><strong>Por que está em alta:</strong> Dezembro começou hoje, e a imprensa já fala do esgotamento de fim de ano (ver Temas Quentes). O estudo que dá base séria ao assunto saiu online na <em>Stress and Health</em> em <strong>26/11/2026</strong>: um <strong>diário de 118 trabalhadores (983 registros)</strong> e um estudo em <strong>três etapas com 284 funcionários</strong>, na China. A <strong>sobrecarga de papel</strong> (demanda demais para o tempo que se tem) e o <strong>conflito de papel</strong> (cobranças que se contradizem) pioraram a qualidade do sono <strong>por meio da ruminação afetiva</strong>, ou seja, ficar remoendo o trabalho com carga emocional. Isso valeu tanto de um dia para o outro na mesma pessoa quanto entre pessoas diferentes. E a <strong>"liderança servidora"</strong> (líder que prioriza o desenvolvimento e o bem-estar da equipe) <strong>amorteceu</strong> o efeito da sobrecarga sobre a ruminação.</li>
+<li><strong>Ângulo para Carol:</strong> YouTube ou carrossel em duas camadas: para a seguidora ("não é só cansaço, é a cabeça levando o trabalho para a cama") e para a Carol como líder de equipe e de ministério ("o jeito como você lidera entra no sono de quem trabalha com você"). Continua o fio de 30/11 (ruminação nos dias de folga), agora com o sono e a liderança. <strong>Ressalvas:</strong> trabalhadores chineses, sono relatado pelas próprias pessoas; li só o resumo, que não traz tamanho do efeito.</li>
+<li><strong>Gancho sugerido:</strong> "Você desliga o computador às seis e o trabalho deita com você às onze. Tem nome isso, e tem estudo."</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1002/smi.70244" target="_blank">10.1002/smi.70244</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43097529/" target="_blank">PubMed (PMID 43097529)</a></li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-hot">
+        <div class="card-header">
+            <span class="icon">🔥</span>
+            <h2>Temas Quentes no Instagram/YouTube (últimas 72h)</h2>
+        </div>
+        <div class="card-body">
+            <p>Sem acesso a métricas das plataformas, a lista vem de cobertura pública indexada. Não encontrei publicação dos perfis da BIBLIOTECA sobre os temas de hoje.</p>
+<p>1. <strong>"Dezembrite" na imprensa.</strong> O Brasil em Folhas publicou hoje (01/12) que psiquiatras relatam aumento de crises de ansiedade e depressão em dezembro, chamando o fenômeno de "dezembrite" ou "síndrome do final de ano". A matéria <strong>não cita nenhum médico pelo nome, nenhum número e nenhum estudo</strong>. O tema vai circular o mês inteiro; se a Carol entrar, a base séria é a Tendência 3 e a Descoberta 1, não a matéria. <a href="https://brasilemfolhas.com.br/2026/12/psiquiatras-relatam-aumento-de-crises-de-ansiedade-e-depressao-em-dezembro/" target="_blank">Brasil em Folhas (01/12/2026)</a></p>
+<p>2. <strong>Celular para acalmar a criança.</strong> A PsyPost (28/11) voltou a um estudo do <em>Journal of Communication</em> (online em <strong>julho de 2026</strong>) com <strong>87 crianças americanas de 2,5 a 7,5 anos</strong>. Em pouco mais de <strong>87%</strong> delas, usar tela para acalmar e as habilidades de autocontrole e flexibilidade se influenciaram nos dois sentidos, num ciclo. Em <strong>7%</strong>, o uso de tela para acalmar veio antes da piora dessas habilidades. <strong>Sintomas depressivos dos pais</strong> aumentaram a chance de cair nesse segundo grupo. Telas na infância saíram em 27 e 30/11; o ângulo novo aqui é a <strong>tela como calmante</strong> e a saúde mental de quem cuida. Amostra pequena, e ordem no tempo não prova causa. <a href="https://www.psypost.org/calming-kids-with-screens-creates-a-developmental-feedback-loop-for-most-familie/" target="_blank">PsyPost (28/11/2026)</a> · <a href="https://doi.org/10.1093/joc/jqag009" target="_blank">DOI do artigo</a></p>
+<p>3. <strong>"600 anos de pesquisa sobre felicidade."</strong> O ScienceDaily publicou em 30/11 um artigo de reflexão do <em>Journal of Happiness Studies</em> (online em <strong>agosto de 2026</strong>): 13 pesquisadores veteranos do bem-estar, somando cerca de 600 anos de carreira, conversaram por Zoom e resumiram cinco lições. A principal: <strong>relacionamentos estão entre as fontes mais fortes de felicidade</strong>, e dinheiro pesa menos depois que as necessidades estão cobertas. Não é estudo com dados novos, é uma conversa entre especialistas. Bate com a nota <code>Felicidade</code> do segundo cérebro (o Estudo de Harvard: "Bons relacionamentos nos mantêm mais felizes e saudáveis"). <a href="https://www.sciencedaily.com/releases/2026/11/261130004241.htm" target="_blank">ScienceDaily (30/11/2026)</a> · <a href="https://doi.org/10.1007/s10902-026-01092-6" target="_blank">DOI do artigo</a></p>
+<p>4. <strong>Computador feito com neurônios vivos.</strong> Manchete do ScienceDaily (30/11): Princeton montou uma malha 3D de fios e eletrodos microscópicos onde dezenas de milhares de neurônios vivos cresceram e aprenderam a distinguir padrões. O artigo é da <em>Nature Electronics</em> de <strong>abril de 2026</strong>. Bom para curiosidade (o cérebro gasta "cerca de um milionésimo" da energia da IA em tarefas parecidas, segundo o pesquisador), mas é tecnologia de laboratório, sem uso prático ainda. <a href="https://www.sciencedaily.com/releases/2026/11/261128193125.htm" target="_blank">ScienceDaily (30/11/2026)</a> · <a href="https://doi.org/10.1038/s41928-026-01608-1" target="_blank">DOI do artigo</a></p>
+        </div>
+    </section>
+
+    <section class="card card-alert">
+        <div class="card-header">
+            <span class="icon">⚠️</span>
+            <h2>Alerta de Ruído</h2>
+        </div>
+        <div class="card-body">
+            <ul>
+<li><strong>"Dezembrite" como diagnóstico.</strong> Não é diagnóstico médico, e a matéria que espalhou o termo hoje não tem fonte. Usar como conversa sobre cansaço acumulado, nunca como rótulo. Para quem já tem diagnóstico de ansiedade ou depressão, a frase de segurança continua sendo "converse com o seu médico".</li>
+<li><strong>"Suplemento traz benefício inesperado para o cérebro."</strong> Manchete do ScienceDaily (26/11) sobre a urolitina A. O ensaio é da <em>JAMA Network Open</em> de <strong>outubro de 2026</strong>, com <strong>50 adultos com obesidade</strong>, por 4 semanas. O fluxo de sangue no cérebro aumentou durante uma tarefa de memória, <strong>mas memória e atenção não melhoraram</strong>. Os próprios autores dizem que não dá para saber se isso vira benefício cognitivo. <a href="https://www.sciencedaily.com/releases/2026/11/261125045311.htm" target="_blank">ScienceDaily</a> · <a href="https://doi.org/10.1001/jamanetworkopen.2026.38047" target="_blank">DOI</a></li>
+<li><strong>"40% da sua felicidade depende só de você."</strong> O número aparece na matéria dos "600 anos" (Temas Quentes 3), mas a própria página diz que são <strong>estimativas teóricas, não proporções fixas</strong>. Não usar como dado.</li>
+<li><strong>"Dormir mal entope o cérebro."</strong> Leitura apressada da matéria da PsyPost (30/11) sobre drenagem de líquido para a medula do crânio (<em>eLife</em>). Foram <strong>87 pacientes chineses que já tinham doenças neurológicas</strong> e iam fazer punção lombar; o sono foi relatado por eles mesmos; é associação. Sono já saiu em 26, 27 e 30/11. <a href="https://www.psypost.org/poor-sleep-isnt-just-leaving-you-foggy-neuroscientists-found-its-linked-to-a-surprising-slowdown-in-your-brains-fluid-drainage/" target="_blank">PsyPost (30/11/2026)</a></li>
+<li><strong>"Perda de memória não é o primeiro sinal de Alzheimer" e "os cinco tipos de depressão".</strong> O primeiro é estudo em <strong>camundongos</strong> (<em>Nature Communications</em>, ScienceDaily 29/11). O segundo é da <em>Nature Mental Health</em> de <strong>agosto de 2026</strong>, com magnetoencefalografia, um exame raro que os próprios autores dizem que dificilmente vai virar ferramenta de diagnóstico; os grupos ainda precisam ser confirmados em outras amostras. Nenhum dos dois serve para a seguidora se autoavaliar. <a href="https://www.sciencedaily.com/releases/2026/11/261127203635.htm" target="_blank">ScienceDaily (29/11/2026)</a> · <a href="https://www.psypost.org/brain-rhythm-patterns-point-to-five-subtypes-of-depression-with-different-symptom-profiles/" target="_blank">PsyPost (29/11/2026)</a></li>
+<li><strong>"Mulheres são mais fáceis de convencer."</strong> Leitura errada do estudo da PNAS (Tendência 2). A diferença foi uma associação observada, não testada como causa, em dois temas políticos. Não usar.</li>
+</ul>
+        </div>
+    </section>
+
+    <section class="card card-idea">
+        <div class="card-header">
+            <span class="icon">💡</span>
+            <h2>Ideia Rápida do Dia</h2>
+        </div>
+        <div class="card-body">
+            <ul>
+<li><strong>Tema:</strong> "O problema não é faltar carinho com você mesma. É sobrar dureza." O que um estudo com 363 jovens mostrou sobre autocrítica, culpa e vergonha.</li>
+<li><strong>Formato:</strong> Reel de 60 a 75 segundos, falado direto para a câmera. Pode virar carrossel de 5 telas: "culpa x vergonha" lado a lado, com uma frase de exemplo para cada.</li>
+<li><strong>Gancho:</strong> "Você errou e a primeira frase que veio na sua cabeça foi 'eu sou um desastre'? Então presta atenção, porque essa frase tem nome."</li>
+<li><strong>Desenvolvimento (MAS / PORTANTO):</strong> Um estudo publicado na semana passada comparou dois jeitos de reagir a um erro: tratar a si mesma com gentileza, ou tratar a si mesma com dureza. A gente acha que o problema é faltar gentileza. <strong>MAS</strong> o que mais pesou no sofrimento foi a dureza. E o caminho não foi a culpa ("eu fiz algo errado"), foi a vergonha ("eu sou errada"). <strong>PORTANTO</strong>, o primeiro passo não é se encher de frases bonitas; é trocar o sujeito da frase: sair do "eu sou" para o "eu fiz". O que eu fiz, dá para corrigir. Fechar com a distinção que a Carol já tem nas notas <code>Vergonha</code> e <code>Perfeccionismo</code>, apresentada como ferramenta dela, não como algo que o estudo testou. <strong>CTA:</strong> "Qual é a frase que você mais repete para você mesma quando erra? Me conta nos comentários, e troca o 'eu sou' por 'eu fiz'." Ressalva curta na legenda: o estudo foi feito com universitários.</li>
+<li><strong>Fonte:</strong> DOI <a href="https://doi.org/10.1037/cou0000906" target="_blank">10.1037/cou0000906</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43071465/" target="_blank">PubMed (PMID 43071465)</a></li>
+</ul>
+        </div>
+    </section>
+    </div>
+    <div class="footer">
+        <p></p>
+    </div>
+</body>
+</html>
